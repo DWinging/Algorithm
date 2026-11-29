@@ -1,5 +1,18 @@
 # 📅 Algorithm Solve Log
 
+### 🚀 2026-11-29 | Gold Ⅰ [놀이 공원](https://www.acmicpc.net/problem/1561)
+
+> 플랫폼: BaekJoon <br>
+> 알고리즘: 이분 탐색, 파라매트릭 서치
+
+**💡 풀이 핵심(Core Logic):**
+
+* **대기 중인 놀이 기구:** N명이 모두 탑승 가능한 시간대를 구한다.
+
+**🔗 기록:** [github](../Algorithm/2026/11/29/BaekJoon_놀이_공원/)
+
+---
+
 ### 🚀 2026-11-28 | Gold Ⅱ [도토리 숨기기](https://www.acmicpc.net/problem/15732)
 
 > 플랫폼: BaekJoon <br>
