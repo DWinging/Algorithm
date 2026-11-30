@@ -1,5 +1,18 @@
 # 📅 Algorithm Solve Log
 
+### 🚀 2026-11-30 | Gold Ⅱ [얼음 미로](https://www.acmicpc.net/problem/20926)
+
+> 플랫폼: BaekJoon <br>
+> 알고리즘: 다익스트라, 최단거리
+
+**💡 풀이 핵심(Core Logic):**
+
+* **멈추는 위치:** 미끄러졌을때 멈추는 위치가 핵심이다.
+
+**🔗 기록:** [github](../Algorithm/2026/11/30/BaekJoon_얼음_미로/)
+
+---
+
 ### 🚀 2026-11-29 | Gold Ⅰ [놀이 공원](https://www.acmicpc.net/problem/1561)
 
 > 플랫폼: BaekJoon <br>
