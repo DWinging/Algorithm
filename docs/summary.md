@@ -1,5 +1,18 @@
 # 📅 Algorithm Solve Log
 
+### 🚀 2026-12-02 | Gold Ⅰ [고속도로](https://www.acmicpc.net/problem/1884)
+
+> 플랫폼: BaekJoon <br>
+> 알고리즘: 다익스트라, 최단거리
+
+**💡 풀이 핵심(Core Logic):**
+
+* **거리와 비용:** 예산을 넘지 않는 최단 거리를 구하는 문제다.
+
+**🔗 기록:** [github](../Algorithm/2026/12/02/BaekJoon_고속도로/)
+
+---
+
 ### 🚀 2026-12-01 | Gold Ⅰ [변신 이동 게임](https://www.acmicpc.net/problem/15906)
 
 > 플랫폼: BaekJoon <br>
