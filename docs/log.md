@@ -15,6 +15,16 @@
   </thead>
   <tbody>
     <tr>
+      <td align="center" nowrap="nowrap">26-12-01</td>
+      <td align="center" nowrap="nowrap">15906</td>
+      <td align="center" nowrap="nowrap">BaekJoon</td>
+      <td><a href="https://www.acmicpc.net/problem/15906">Gold Ⅰ</a> 변신 이동 게임</td>
+      <td>다익스트라, 최단거리</td>
+      <td>다익스트라, XOR</td>
+      <td align="center"><a href="../Algorithm/2026/12/01/BaekJoon_변신_이동_게임/">github</a></td>
+      <td align="center">-</td>
+    </tr>
+    <tr>
       <td align="center" nowrap="nowrap">26-11-30</td>
       <td align="center" nowrap="nowrap">20926</td>
       <td align="center" nowrap="nowrap">BaekJoon</td>

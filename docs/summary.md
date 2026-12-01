@@ -1,5 +1,18 @@
 # 📅 Algorithm Solve Log
 
+### 🚀 2026-12-01 | Gold Ⅰ [변신 이동 게임](https://www.acmicpc.net/problem/15906)
+
+> 플랫폼: BaekJoon <br>
+> 알고리즘: 다익스트라, 최단거리
+
+**💡 풀이 핵심(Core Logic):**
+
+* **변신:** 변신 상태에서 워프 포인트를 찾을 때 비용을 관리하는 것이 핵심
+
+**🔗 기록:** [github](../Algorithm/2026/12/01/BaekJoon_변신_이동_게임/)
+
+---
+
 ### 🚀 2026-11-30 | Gold Ⅱ [얼음 미로](https://www.acmicpc.net/problem/20926)
 
 > 플랫폼: BaekJoon <br>
