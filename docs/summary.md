@@ -13,6 +13,19 @@
 
 ---
 
+### 🚀 2026-12-03 | Platinum Ⅴ [일방통행](https://www.acmicpc.net/problem/1412)
+
+> 플랫폼: BaekJoon <br>
+> 알고리즘: 위상 정렬, DAG
+
+**💡 풀이 핵심(Core Logic):**
+
+* **일방통행:** 일방통행 경로를 분석하는 것이 핵심
+
+**🔗 기록:** [github](../Algorithm/2026/12/03/BaekJoon_일방통행/)
+
+---
+
 ### 🚀 2026-12-02 | Gold Ⅰ [고속도로](https://www.acmicpc.net/problem/1884)
 
 > 플랫폼: BaekJoon <br>

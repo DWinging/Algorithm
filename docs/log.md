@@ -25,6 +25,16 @@
       <td align="center">-</td>
     </tr>
     <tr>
+      <td align="center" nowrap="nowrap">26-12-03</td>
+      <td align="center" nowrap="nowrap">1412</td>
+      <td align="center" nowrap="nowrap">BaekJoon</td>
+      <td><a href="https://www.acmicpc.net/problem/1412">Platinum Ⅴ</a> 일방통행</td>
+      <td>위상 정렬, DAG</td>
+      <td>위상 정렬, DAG</td>
+      <td align="center"><a href="../Algorithm/2026/12/03/BaekJoon_일방통행/">github</a></td>
+      <td align="center">-</td>
+    </tr>
+    <tr>
       <td align="center" nowrap="nowrap">26-12-02</td>
       <td align="center" nowrap="nowrap">1884</td>
       <td align="center" nowrap="nowrap">BaekJoon</td>
