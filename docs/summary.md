@@ -1,5 +1,18 @@
 # 📅 Algorithm Solve Log
 
+### 🚀 2026-12-04 | Platinum Ⅴ [무술 연습](https://www.acmicpc.net/problem/1803)
+
+> 플랫폼: BaekJoon <br>
+> 알고리즘: 위상 정렬, DAG, 재귀
+
+**💡 풀이 핵심(Core Logic):**
+
+* **우선 순위:** 반드시 활 또는 방패를 들어야하는 사람을 우선 처리한다. 
+
+**🔗 기록:** [github](../Algorithm/2026/12/04/BaekJoon_무술_연습/)
+
+---
+
 ### 🚀 2026-12-02 | Gold Ⅰ [고속도로](https://www.acmicpc.net/problem/1884)
 
 > 플랫폼: BaekJoon <br>
