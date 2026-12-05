@@ -1,5 +1,18 @@
 # 📅 Algorithm Solve Log
 
+### 🚀 2026-12-05 | Gold Ⅱ [국왕의 방문](https://www.acmicpc.net/problem/2982)
+
+> 플랫폼: BaekJoon <br>
+> 알고리즘: 다익스트라, 최단거리
+
+**💡 풀이 핵심(Core Logic):**
+
+* **도로 통제:** 도로 통제 시간을 관리하는 것이 핵심
+
+**🔗 기록:** [github](../Algorithm/2026/12/05/BaekJoon_국왕의_방문/)
+
+---
+
 ### 🚀 2026-12-04 | Platinum Ⅴ [무술 연습](https://www.acmicpc.net/problem/1803)
 
 > 플랫폼: BaekJoon <br>
