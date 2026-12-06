@@ -1,5 +1,18 @@
 # 📅 Algorithm Solve Log
 
+### 🚀 2026-12-06 | Gold Ⅴ [선 긋기](https://www.acmicpc.net/problem/2170)
+
+> 플랫폼: BaekJoon <br>
+> 알고리즘: 스위핑, 정렬
+
+**💡 풀이 핵심(Core Logic):**
+
+* **정렬:** 정렬 조건이 핵심
+
+**🔗 기록:** [github](../Algorithm/2026/12/06/BaekJoon_선_긋기/)
+
+---
+
 ### 🚀 2026-12-05 | Gold Ⅱ [국왕의 방문](https://www.acmicpc.net/problem/2982)
 
 > 플랫폼: BaekJoon <br>

@@ -15,6 +15,16 @@
   </thead>
   <tbody>
     <tr>
+      <td align="center" nowrap="nowrap">26-12-06</td>
+      <td align="center" nowrap="nowrap">2170</td>
+      <td align="center" nowrap="nowrap">BaekJoon</td>
+      <td><a href="https://www.acmicpc.net/problem/2170">Gold Ⅴ</a> 선 긋기</td>
+      <td>스위핑, 정렬</td>
+      <td>스위핑, 정렬</td>
+      <td align="center"><a href="../Algorithm/2026/12/06/BaekJoon_선_긋기/">github</a></td>
+      <td align="center">-</td>
+    </tr>
+    <tr>
       <td align="center" nowrap="nowrap">26-12-05</td>
       <td align="center" nowrap="nowrap">2982</td>
       <td align="center" nowrap="nowrap">BaekJoon</td>
