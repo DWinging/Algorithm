@@ -15,6 +15,16 @@
   </thead>
   <tbody>
     <tr>
+      <td align="center" nowrap="nowrap">26-12-07</td>
+      <td align="center" nowrap="nowrap">13334</td>
+      <td align="center" nowrap="nowrap">BaekJoon</td>
+      <td><a href="https://www.acmicpc.net/problem/13334">Gold Ⅱ</a> 철로</td>
+      <td>스위핑, 정렬, 자료구조, 우선순위 큐</td>
+      <td>스위핑, 정렬, 우선순위 큐</td>
+      <td align="center"><a href="../Algorithm/2026/12/07/BaekJoon_철로/">github</a></td>
+      <td align="center">-</td>
+    </tr>
+    <tr>
       <td align="center" nowrap="nowrap">26-12-06</td>
       <td align="center" nowrap="nowrap">2170</td>
       <td align="center" nowrap="nowrap">BaekJoon</td>

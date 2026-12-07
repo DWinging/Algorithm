@@ -1,5 +1,18 @@
 # 📅 Algorithm Solve Log
 
+### 🚀 2026-12-07 | Gold Ⅱ [철로](https://www.acmicpc.net/problem/13334)
+
+> 플랫폼: BaekJoon <br>
+> 알고리즘: 스위핑, 정렬, 자료구조, 우선순위 큐
+
+**💡 풀이 핵심(Core Logic):**
+
+* **구간 탐색:** 구간의 기준점에 따라 풀이가 달라진다.
+
+**🔗 기록:** [github](../Algorithm/2026/12/07/BaekJoon_철로/)
+
+---
+
 ### 🚀 2026-12-06 | Gold Ⅴ [선 긋기](https://www.acmicpc.net/problem/2170)
 
 > 플랫폼: BaekJoon <br>
