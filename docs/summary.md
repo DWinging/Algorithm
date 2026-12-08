@@ -1,5 +1,18 @@
 # 📅 Algorithm Solve Log
 
+### 🚀 2026-12-08 | Gold Ⅰ [스카이라인](https://www.acmicpc.net/problem/1933)
+
+> 플랫폼: BaekJoon <br>
+> 알고리즘: 스위핑, 우선순위 큐, 정렬
+
+**💡 풀이 핵심(Core Logic):**
+
+* **상태 관리:** 건물의 높이를 관리하는 것이 핵심이다.
+
+**🔗 기록:** [github](../Algorithm/2026/12/08/BaekJoon_스카이라인/)
+
+---
+
 ### 🚀 2026-12-07 | Gold Ⅱ [철로](https://www.acmicpc.net/problem/13334)
 
 > 플랫폼: BaekJoon <br>
