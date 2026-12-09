@@ -15,6 +15,16 @@
   </thead>
   <tbody>
     <tr>
+      <td align="center" nowrap="nowrap">26-12-09</td>
+      <td align="center" nowrap="nowrap">10800</td>
+      <td align="center" nowrap="nowrap">BaekJoon</td>
+      <td><a href="https://www.acmicpc.net/problem/10800">Gold Ⅱ</a> 컬러볼</td>
+      <td>자료구조, 누적 합, 스택, 정렬, 스위핑</td>
+      <td>누적 합, 정렬, 스택</td>
+      <td align="center"><a href="../Algorithm/2026/12/09/BaekJoon_컬러볼/">github</a></td>
+      <td align="center">-</td>
+    </tr>
+    <tr>
       <td align="center" nowrap="nowrap">26-12-08</td>
       <td align="center" nowrap="nowrap">1933</td>
       <td align="center" nowrap="nowrap">BaekJoon</td>

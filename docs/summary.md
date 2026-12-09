@@ -1,5 +1,18 @@
 # 📅 Algorithm Solve Log
 
+### 🚀 2026-12-09 | Gold Ⅱ [컬러볼](https://www.acmicpc.net/problem/10800)
+
+> 플랫폼: BaekJoon <br>
+> 알고리즘: 자료구조, 누적 합, 스택, 정렬, 스위핑
+
+**💡 풀이 핵심(Core Logic):**
+
+* **상태 갱신:** 누적합을 갱신하고, 같은 사이즈의 공을 관리하는 것이 핵심
+
+**🔗 기록:** [github](../Algorithm/2026/12/09/BaekJoon_컬러볼/)
+
+---
+
 ### 🚀 2026-12-08 | Gold Ⅰ [스카이라인](https://www.acmicpc.net/problem/1933)
 
 > 플랫폼: BaekJoon <br>
