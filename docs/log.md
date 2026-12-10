@@ -15,6 +15,16 @@
   </thead>
   <tbody>
     <tr>
+      <td align="center" nowrap="nowrap">26-12-10</td>
+      <td align="center" nowrap="nowrap">1450</td>
+      <td align="center" nowrap="nowrap">BaekJoon</td>
+      <td><a href="https://www.acmicpc.net/problem/1450">Gold Ⅰ</a> 냅색문제</td>
+      <td>중간에서 만나기, 정렬, 이분 탐색</td>
+      <td>중간에서 만나기, 이분 탐색, Upper Bound</td>
+      <td align="center"><a href="../Algorithm/2026/12/10/BaekJoon_냅색문제/">github</a></td>
+      <td align="center">-</td>
+    </tr>
+    <tr>
       <td align="center" nowrap="nowrap">26-12-09</td>
       <td align="center" nowrap="nowrap">10800</td>
       <td align="center" nowrap="nowrap">BaekJoon</td>

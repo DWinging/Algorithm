@@ -1,5 +1,18 @@
 # 📅 Algorithm Solve Log
 
+### 🚀 2026-12-10 | Gold Ⅰ [냅색문제](https://www.acmicpc.net/problem/1450)
+
+> 플랫폼: BaekJoon <br>
+> 알고리즘: 중간에서 만나기, 정렬, 이분 탐색
+
+**💡 풀이 핵심(Core Logic):**
+
+* **두 그룹으로 나누기:** 물건을 2개의 그룹으로 나누고 계산하는 것이 핵심
+
+**🔗 기록:** [github](../Algorithm/2026/12/10/BaekJoon_냅색문제/)
+
+---
+
 ### 🚀 2026-12-09 | Gold Ⅱ [컬러볼](https://www.acmicpc.net/problem/10800)
 
 > 플랫폼: BaekJoon <br>
