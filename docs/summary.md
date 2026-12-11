@@ -1,5 +1,18 @@
 # 📅 Algorithm Solve Log
 
+### 🚀 2026-12-11 | Platinum Ⅳ [스티커 수집](https://www.acmicpc.net/problem/1093)
+
+> 플랫폼: BaekJoon <br>
+> 알고리즘: 중간에서 만나기, 이분 탐색, 정렬
+
+**💡 풀이 핵심(Core Logic):**
+
+* **지배 관계:** 지배 관계를 이해해야 풀 수 있다.
+
+**🔗 기록:** [github](../Algorithm/2026/12/11/BaekJoon_스티커_수집/)
+
+---
+
 ### 🚀 2026-12-10 | Gold Ⅰ [냅색문제](https://www.acmicpc.net/problem/1450)
 
 > 플랫폼: BaekJoon <br>

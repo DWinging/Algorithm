@@ -15,6 +15,16 @@
   </thead>
   <tbody>
     <tr>
+      <td align="center" nowrap="nowrap">26-12-11</td>
+      <td align="center" nowrap="nowrap">1093</td>
+      <td align="center" nowrap="nowrap">BaekJoon</td>
+      <td><a href="https://www.acmicpc.net/problem/1093">Platinum Ⅳ</a> 스티커 수집</td>
+      <td>중간에서 만나기, 이분 탐색, 정렬</td>
+      <td>중간에서 만나기, 이분 탐색, 지배 관계</td>
+      <td align="center"><a href="../Algorithm/2026/12/11/BaekJoon_스티커_수집/">github</a></td>
+      <td align="center">-</td>
+    </tr>
+    <tr>
       <td align="center" nowrap="nowrap">26-12-10</td>
       <td align="center" nowrap="nowrap">1450</td>
       <td align="center" nowrap="nowrap">BaekJoon</td>
