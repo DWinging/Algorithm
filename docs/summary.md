@@ -1,5 +1,18 @@
 # 📅 Algorithm Solve Log
 
+### 🚀 2026-12-12 | Platinum Ⅴ [경찰서](https://www.acmicpc.net/problem/1506)
+
+> 플랫폼: BaekJoon <br>
+> 알고리즘: 그래프, SCC
+
+**💡 풀이 핵심(Core Logic):**
+
+* **그룹 구하기:** 서로 왕복할 수 있는 정점들을 하나의 그룹(SCC)으로 묶는 것이 핵심이다.
+
+**🔗 기록:** [github](../Algorithm/2026/12/12/BaekJoon_경찰서/)
+
+---
+
 ### 🚀 2026-12-11 | Platinum Ⅳ [스티커 수집](https://www.acmicpc.net/problem/1093)
 
 > 플랫폼: BaekJoon <br>
