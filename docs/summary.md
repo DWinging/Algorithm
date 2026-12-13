@@ -1,5 +1,18 @@
 # 📅 Algorithm Solve Log
 
+### 🚀 2026-12-13 | Platinum Ⅴ [즉흥 여행 (Easy)](https://www.acmicpc.net/problem/26146)
+
+> 플랫폼: BaekJoon <br>
+> 알고리즘: SCC, 그래프 이론
+
+**💡 풀이 핵심(Core Logic):**
+
+* **SCC:** SCC의 특징을 파악하는 것이 핵심
+
+**🔗 기록:** [github](../Algorithm/2026/12/13/BaekJoon_즉흥_여행_(Easy)/)
+
+---
+
 ### 🚀 2026-12-12 | Platinum Ⅴ [경찰서](https://www.acmicpc.net/problem/1506)
 
 > 플랫폼: BaekJoon <br>
