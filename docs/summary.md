@@ -1,5 +1,18 @@
 # 📅 Algorithm Solve Log
 
+### 🚀 2026-12-14 | Platinum Ⅳ [도미노](https://www.acmicpc.net/problem/4196)
+
+> 플랫폼: BaekJoon <br>
+> 알고리즘: 그래프, SCC, 위상 정렬, DAG
+
+**💡 풀이 핵심(Core Logic):**
+
+* **SCC 간의 관계:** SCC 간의 진입 차수를 관리하는 것이 핵심
+
+**🔗 기록:** [github](../Algorithm/2026/12/14/BaekJoon_도미노/)
+
+---
+
 ### 🚀 2026-12-13 | Platinum Ⅴ [즉흥 여행 (Easy)](https://www.acmicpc.net/problem/26146)
 
 > 플랫폼: BaekJoon <br>
