@@ -1,5 +1,18 @@
 # 📅 Algorithm Solve Log
 
+### 🚀 2026-12-15 | Platinum Ⅳ [축구 전술](https://www.acmicpc.net/problem/3977)
+
+> 플랫폼: BaekJoon <br>
+> 알고리즘: SCC, 그래프 탐색
+
+**💡 풀이 핵심(Core Logic):**
+
+* **SCC의 특징:** 모든 정점을 방문하기 위한 조건을 판별하는 것이 핵심
+
+**🔗 기록:** [github](../Algorithm/2026/12/15/BaekJoon_축구_전술/)
+
+---
+
 ### 🚀 2026-12-14 | Platinum Ⅳ [도미노](https://www.acmicpc.net/problem/4196)
 
 > 플랫폼: BaekJoon <br>
