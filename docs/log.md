@@ -15,6 +15,16 @@
   </thead>
   <tbody>
     <tr>
+      <td align="center" nowrap="nowrap">26-12-16</td>
+      <td align="center" nowrap="nowrap">6543</td>
+      <td align="center" nowrap="nowrap">BaekJoon</td>
+      <td><a href="https://www.acmicpc.net/problem/6543">Platinum Ⅳ</a> 그래프의 싱크</td>
+      <td>SCC, DAG, 그래프</td>
+      <td>SCC, DAG</td>
+      <td align="center"><a href="../Algorithm/2026/12/16/BaekJoon_그래프의_싱크/">github</a></td>
+      <td align="center">-</td>
+    </tr>
+    <tr>
       <td align="center" nowrap="nowrap">26-12-15</td>
       <td align="center" nowrap="nowrap">3977</td>
       <td align="center" nowrap="nowrap">BaekJoon</td>

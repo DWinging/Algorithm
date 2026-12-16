@@ -1,5 +1,18 @@
 # 📅 Algorithm Solve Log
 
+### 🚀 2026-12-16 | Platinum Ⅳ [그래프의 싱크](https://www.acmicpc.net/problem/6543)
+
+> 플랫폼: BaekJoon <br>
+> 알고리즘: SCC, DAG, 그래프
+
+**💡 풀이 핵심(Core Logic):**
+
+* **싸이클 찾기:** 모든 정점을 순회하는 SCC를 구하는 것이 핵심
+
+**🔗 기록:** [github](../Algorithm/2026/12/16/BaekJoon_그래프의_싱크/)
+
+---
+
 ### 🚀 2026-12-15 | Platinum Ⅳ [축구 전술](https://www.acmicpc.net/problem/3977)
 
 > 플랫폼: BaekJoon <br>
