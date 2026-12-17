@@ -1,5 +1,18 @@
 # 📅 Algorithm Solve Log
 
+### 🚀 2026-12-17 | Platinum Ⅳ [세진 바이러스](https://www.acmicpc.net/problem/15783)
+
+> 플랫폼: BaekJoon <br>
+> 알고리즘: SCC, DAG, 그래프
+
+**💡 풀이 핵심(Core Logic):**
+
+* **SCC의 특징:** 모든 정점을 방문하기 위한 조건을 판별하는 것이 핵심
+
+**🔗 기록:** [github](../Algorithm/2026/12/17/BaekJoon_세진_바이러스/)
+
+---
+
 ### 🚀 2026-12-16 | Platinum Ⅳ [그래프의 싱크](https://www.acmicpc.net/problem/6543)
 
 > 플랫폼: BaekJoon <br>
