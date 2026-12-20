@@ -1,5 +1,18 @@
 # 📅 Algorithm Solve Log
 
+### 🚀 2026-12-20 | Platinum Ⅳ [호텔 관리](https://www.acmicpc.net/problem/16915)
+
+> 플랫폼: BaekJoon <br>
+> 알고리즘: 그래프, SCC, 2-SAT
+
+**💡 풀이 핵심(Core Logic):**
+
+* **방과 스위치의 관계:** 방과 스위치의 관계를 정의하는 것이 핵심이다.
+
+**🔗 기록:** [github](../Algorithm/2026/12/20/BaekJoon_호텔_관리/)
+
+---
+
 ### 🚀 2026-12-19 | Platinum Ⅳ [하우스 M.D.](https://www.acmicpc.net/problem/1217)
 
 > 플랫폼: BaekJoon <br>
