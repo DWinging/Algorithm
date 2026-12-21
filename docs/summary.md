@@ -1,5 +1,18 @@
 # 📅 Algorithm Solve Log
 
+### 🚀 2026-12-21 | Platinum Ⅲ [요가 수업](https://www.acmicpc.net/problem/27503)
+
+> 플랫폼: BaekJoon <br>
+> 알고리즘: SCC, 그래프, 2-SAT
+
+**💡 풀이 핵심(Core Logic):**
+
+* **논리식:** 금지되는 조합을 논리식으로 표현하고 함의 관계로 변환하는 것이 핵심
+
+**🔗 기록:** [github](../Algorithm/2026/12/21/BaekJoon_요가_수업/)
+
+---
+
 ### 🚀 2026-12-20 | Platinum Ⅳ [호텔 관리](https://www.acmicpc.net/problem/16915)
 
 > 플랫폼: BaekJoon <br>
