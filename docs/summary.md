@@ -1,5 +1,18 @@
 # 📅 Algorithm Solve Log
 
+### 🚀 2026-12-22 | Platinum Ⅱ [사랑과 전쟁](https://www.acmicpc.net/problem/4230)
+
+> 플랫폼: BaekJoon <br>
+> 알고리즘: SCC, 그래프, 2-SAT
+
+**💡 풀이 핵심(Core Logic):**
+
+* **논리식:** 각 열에 나올 수 없는 조합을 찾는 것이 핵심
+
+**🔗 기록:** [github](../Algorithm/2026/12/22/BaekJoon_사랑과_전쟁/)
+
+---
+
 ### 🚀 2026-12-21 | Platinum Ⅲ [요가 수업](https://www.acmicpc.net/problem/27503)
 
 > 플랫폼: BaekJoon <br>
