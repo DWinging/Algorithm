@@ -15,6 +15,16 @@
   </thead>
   <tbody>
     <tr>
+      <td align="center" nowrap="nowrap">26-12-23</td>
+      <td align="center" nowrap="nowrap">21481</td>
+      <td align="center" nowrap="nowrap">BaekJoon</td>
+      <td><a href="https://www.acmicpc.net/problem/21481">Platinum Ⅱ</a> Раскраска в три цвета</td>
+      <td>SCC, 그래프, 2-SAT</td>
+      <td>SCC, 2-SAT</td>
+      <td align="center"><a href="../Algorithm/2026/12/23/BaekJoon_Раскраска_в_три_цвета/">github</a></td>
+      <td align="center">-</td>
+    </tr>
+    <tr>
       <td align="center" nowrap="nowrap">26-12-22</td>
       <td align="center" nowrap="nowrap">4230</td>
       <td align="center" nowrap="nowrap">BaekJoon</td>

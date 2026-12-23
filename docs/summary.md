@@ -1,5 +1,18 @@
 # 📅 Algorithm Solve Log
 
+### 🚀 2026-12-23 | Platinum Ⅱ [Раскраска в три цвета](https://www.acmicpc.net/problem/21481)
+
+> 플랫폼: BaekJoon <br>
+> 알고리즘: SCC, 그래프, 2-SAT
+
+**💡 풀이 핵심(Core Logic):**
+
+* **변수 정의:** 각 정점의 선택지를 두 가지로 압축하고, 금지되는 색상 조합을 함의 관계로 표현하는 것이 핵심.
+
+**🔗 기록:** [github](../Algorithm/2026/12/23/BaekJoon_Раскраска_в_три_цвета/)
+
+---
+
 ### 🚀 2026-12-22 | Platinum Ⅱ [사랑과 전쟁](https://www.acmicpc.net/problem/4230)
 
 > 플랫폼: BaekJoon <br>
