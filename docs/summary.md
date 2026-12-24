@@ -1,5 +1,18 @@
 # 📅 Algorithm Solve Log
 
+### 🚀 2026-12-24 | Platinum Ⅱ [ATM](https://www.acmicpc.net/problem/4013)
+
+> 플랫폼: BaekJoon <br>
+> 알고리즘: SCC, DP, DAG, 위상 정렬, 그래프
+
+**💡 풀이 핵심(Core Logic):**
+
+* **위상 정렬과 DP:** SCC의 위상 관계를 기반으로 시작점에서 도달 가능한 경로의 최대 누적 값을 갱신하는 것이 핵심
+
+**🔗 기록:** [github](../Algorithm/2026/12/24/BaekJoon_ATM/)
+
+---
+
 ### 🚀 2026-12-23 | Platinum Ⅱ [Раскраска в три цвета](https://www.acmicpc.net/problem/21481)
 
 > 플랫폼: BaekJoon <br>
