@@ -1,5 +1,18 @@
 # 📅 Algorithm Solve Log
 
+### 🚀 2026-12-25 | Platinum Ⅲ [맛집 탐방](https://www.acmicpc.net/problem/20560)
+
+> 플랫폼: BaekJoon <br>
+> 알고리즘: SCC, DAG, 그래프, DP
+
+**💡 풀이 핵심(Core Logic):**
+
+* **카운팅:** 방문한 맛집과 맛집을 방문할 때 사용한 길을 관리하는 것이 핵심
+
+**🔗 기록:** [github](../Algorithm/2026/12/25/BaekJoon_맛집_탐방/)
+
+---
+
 ### 🚀 2026-12-24 | Platinum Ⅱ [ATM](https://www.acmicpc.net/problem/4013)
 
 > 플랫폼: BaekJoon <br>

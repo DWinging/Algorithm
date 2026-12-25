@@ -15,6 +15,16 @@
   </thead>
   <tbody>
     <tr>
+      <td align="center" nowrap="nowrap">26-12-25</td>
+      <td align="center" nowrap="nowrap">20560</td>
+      <td align="center" nowrap="nowrap">BaekJoon</td>
+      <td><a href="https://www.acmicpc.net/problem/20560">Platinum Ⅲ</a> 맛집 탐방</td>
+      <td>SCC, DAG, 그래프, DP</td>
+      <td>SCC, DAG, DP</td>
+      <td align="center"><a href="../Algorithm/2026/12/25/BaekJoon_맛집_탐방/">github</a></td>
+      <td align="center">-</td>
+    </tr>
+    <tr>
       <td align="center" nowrap="nowrap">26-12-24</td>
       <td align="center" nowrap="nowrap">4013</td>
       <td align="center" nowrap="nowrap">BaekJoon</td>
