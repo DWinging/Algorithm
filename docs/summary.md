@@ -1,5 +1,19 @@
 # 📅 Algorithm Solve Log
 
+### 🚀 2026-12-26 | Platinum Ⅲ [여행사 운영하기](https://www.acmicpc.net/problem/22961)
+
+> 플랫폼: BaekJoon <br>
+> 알고리즘: 그래프, SCC, DAG, DP
+
+**💡 풀이 핵심(Core Logic):**
+
+* **그래프 재구성:** 각 도시에서 갈 수 있는 지점을 정의한다.
+* **DAG 구성:** 도시 간의 관계를 정의한 후 각 도시에서 방문 할 수 있는 최대, 최소 값을 관리한다.
+
+**🔗 기록:** [github](../Algorithm/2026/12/26/BaekJoon_여행사_운영하기/)
+
+---
+
 ### 🚀 2026-12-25 | Platinum Ⅲ [맛집 탐방](https://www.acmicpc.net/problem/20560)
 
 > 플랫폼: BaekJoon <br>
