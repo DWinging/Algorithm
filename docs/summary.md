@@ -1,5 +1,18 @@
 # 📅 Algorithm Solve Log
 
+### 🚀 2026-12-27 | Platinum Ⅳ [도시 왕복하기 1](https://www.acmicpc.net/problem/17412)
+
+> 플랫폼: BaekJoon <br>
+> 알고리즘: 그래프, Flows
+
+**💡 풀이 핵심(Core Logic):**
+
+* **네트워크 플로우:** 각 간선의 용량을 1로 설정하여 서로 다른 경로로 이동할 수 있는 최대 횟수를 구하는 것이 핵심
+
+**🔗 기록:** [github](../Algorithm/2026/12/28/BaekJoon_도시_왕복하기_1/)
+
+---
+
 ### 🚀 2026-12-26 | Platinum Ⅲ [여행사 운영하기](https://www.acmicpc.net/problem/22961)
 
 > 플랫폼: BaekJoon <br>
