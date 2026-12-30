@@ -1,5 +1,18 @@
 # 📅 Algorithm Solve Log
 
+### 🚀 2026-12-30 | Platinum Ⅲ [열혈강호 3](https://www.acmicpc.net/problem/11377)
+
+> 플랫폼: BaekJoon <br>
+> 알고리즘: 그래프, Flows
+
+**💡 풀이 핵심(Core Logic):**
+
+* **가상의 공급점:** K개의 업무를 추가로 분배하는 공급원을 배치하는 것이 핵심
+
+**🔗 기록:** [github](../Algorithm/2026/12/30/BaekJoon_열혈강호_3/)
+
+---
+
 ### 🚀 2026-12-29 | Platinum Ⅲ [도시 왕복하기 2](https://www.acmicpc.net/problem/2316)
 
 > 플랫폼: BaekJoon <br>
