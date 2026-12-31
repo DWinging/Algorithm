@@ -1,5 +1,18 @@
 # 📅 Algorithm Solve Log
 
+### 🚀 2026-12-31 | Platinum Ⅳ [열혈강호](https://www.acmicpc.net/problem/11375)
+
+> 플랫폼: BaekJoon <br>
+> 알고리즘: 이분 매칭
+
+**💡 풀이 핵심(Core Logic):**
+
+* **이분 매칭:** 직원과 일을 일대일 매칭 시키는 것이 핵심
+
+**🔗 기록:** [github](../Algorithm/2026/12/31/BaekJoon_열혈강호/)
+
+---
+
 ### 🚀 2026-12-30 | Platinum Ⅲ [열혈강호 3](https://www.acmicpc.net/problem/11377)
 
 > 플랫폼: BaekJoon <br>
