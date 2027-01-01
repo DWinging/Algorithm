@@ -1,4 +1,4 @@
-### SWEA 309 [Best Time to Buy and Sell Stock with Cooldown](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/description/) (Java)
+### LeetCode 309 [Best Time to Buy and Sell Stock with Cooldown](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/description/) (Java)
 
 > **날짜:** 2026년 7월 22일 <br>
 > **알고리즘:** DP <br>

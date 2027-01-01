@@ -1,9 +1,9 @@
 ### LeetCode 1361 [Validate Binary Tree Nodes](https://leetcode.com/problems/validate-binary-tree-nodes/description/) (Java)
 
 > **날짜:** 2026년 8월 18일 <br>
-> **알고리즘:** 트리, 그래프 탐색<br>
+> **알고리즘:** 트리, BFS<br>
 > **언어:**  Java <br>
-> **핵심 키워드:** 트리, BFS, DFS
+> **핵심 키워드:** 트리, BFS
 
 ## 📌 문제 개요
 

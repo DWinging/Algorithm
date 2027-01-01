@@ -1,7 +1,7 @@
 ### SWEA 7699 [수지의 수지 맞는 여행](https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AWqUzj0arpkDFARG) (Java)
 
 > **날짜:** 2026년 6월 22일 <br>
-> **알고리즘:** DFS <br>
+> **알고리즘:** DFS, 비트마스킹 <br>
 > **언어:**  Java <br>
 > **핵심 키워드:** DFS, 비트마스킹
 

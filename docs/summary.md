@@ -1371,7 +1371,7 @@
 
 ### 🚀 2026-09-16 | Lv3 [선입 선출 스케줄링](https://school.programmers.co.kr/learn/courses/30/lessons/12920)
 
-> 플랫폼: Codeforces <br>
+> 플랫폼: 프로그래머스 <br>
 > 알고리즘: 이분 탐색
 
 **💡 풀이 핵심(Core Logic):**  
@@ -1739,7 +1739,7 @@
 ### 🚀 2026-08-18 | Medium [Validate Binary Tree Nodes](https://leetcode.com/problems/validate-binary-tree-nodes/description/)
 
 > 플랫폼: LeetCode <br>
-> 알고리즘: 트리, BFS, DFS
+> 알고리즘: 트리, BFS
 
 **💡 풀이 핵심(Core Logic):**  
 
@@ -2180,7 +2180,7 @@
 ### 🚀 2026-07-15 | hard [Longest Path With Different Adjacent Characters](https://leetcode.com/problems/longest-path-with-different-adjacent-characters/description/)
 
 > 플랫폼: LeetCode <br>
-> 알고리즘: 트리 DP
+> 알고리즘: 트리 DP, DFS
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -2264,7 +2264,7 @@
 ### 🚀 2026-07-09 | Hard [Course Schedule III](https://leetcode.com/problems/course-schedule-iii/description/)
 
 > 플랫폼: LeetCode <br>
-> 알고리즘: 그리디, 정렬, 우선순위 큐
+> 알고리즘: 정렬, 그리디, 우선순위 큐
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -2690,7 +2690,7 @@
 ### 🚀 2026-06-06 | D5 [문자열 동화](https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AXMCa8EaVioDFAWv)
 
 > 플랫폼: SWEA <br>
-> 알고리즘: 정렬, 그리디
+> 알고리즘: 문자열, 그리디
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -2836,7 +2836,7 @@
 ### 🚀 2026-05-26 | Lv3 [보행자 천국](https://school.programmers.co.kr/learn/courses/30/lessons/1832)
 
 > 플랫폼: 프로그래머스 <br>
-> 알고리즘: DP, 수학
+> 알고리즘: DP
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -2876,7 +2876,7 @@
 ### 🚀 2026-05-23 | D5 [스택 장인](https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AWopE0K61xADFARx)
 
 > 플랫폼: SWEA <br>
-> 알고리즘: 스택
+> 알고리즘: 자료 구조, 스택
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -2984,7 +2984,7 @@
 ### 🚀 2026-05-15 | Lv4 [행렬과 연산](https://school.programmers.co.kr/learn/courses/30/lessons/118670)
 
 > 플랫폼: 프로그래머스 <br>
-> 알고리즘: 덱
+> 알고리즘: 자료 구조, 덱
 
 * **🔧 트러블 슈팅:**
 
@@ -3045,7 +3045,7 @@
 ### 🚀 2026-05-12 | Lv3 [풍선 터트리기](https://school.programmers.co.kr/learn/courses/30/lessons/68646)
 
 > 플랫폼: 프로그래머스 <br>
-> 알고리즘: 스택
+> 알고리즘: 자료 구조, 스택
 
 **💡 핵심 인사이트:**
 
@@ -3060,7 +3060,7 @@
 
 ### 🚀 2026-05-11 | Medium [검색어와 접두사](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-search-terms-and-prefixes/description) 
 
-> 플랫폼: 코드 트리 <br>
+> 플랫폼: 코드트리 <br>
 > 알고리즘: 트라이
 
 **💡 핵심 인사이트:**
@@ -3122,7 +3122,7 @@
 ### 🚀 2026-05-07 | Lv3 [카드 짝 맞추기](https://school.programmers.co.kr/learn/courses/30/lessons/72415?language=java)
 
 > 플랫폼: 프로그래머스 <br>
-> 알고리즘: 시뮬레이션, BFS, DFS
+> 알고리즘: 시뮬레이션, DFS(백트래킹), BFS, 비트마스킹
 
 
 **💡 핵심 인사이트 (함수 모듈화의 역설):**

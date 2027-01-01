@@ -1349,8 +1349,8 @@
       <td align="center" nowrap="nowrap">1361</td>
       <td align="center" nowrap="nowrap">LeetCode</td>
       <td><a href="https://leetcode.com/problems/validate-binary-tree-nodes/description/">Medium</a> Validate Binary Tree Nodes</td>
-      <td>트리, BFS, DFS</td>
-      <td>트리, BFS, DFS</td>
+      <td>트리, BFS</td>
+      <td>트리, BFS</td>
       <td align="center"><a href="../Algorithm/2026/08/18/LeetCode_Validate_Binary_Tree_Nodes/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -1899,7 +1899,7 @@
       <td align="center" nowrap="nowrap">7699</td>
       <td align="center" nowrap="nowrap">SWEA</td>
       <td><a href="https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AWqUzj0arpkDFARG">D4</a> 수지의 수지 맞는 여행</td>
-      <td>DFS</td>
+      <td>DFS, 비트마스킹</td>
       <td>DFS, 비트마스킹</td>
       <td align="center"><a href="../Algorithm/2026/06/22/SWEA_수지의_수지_맞는_여행/">github</a></td>
       <td align="center">-</td>
@@ -1999,7 +1999,7 @@
       <td align="center" nowrap="nowrap">3410</td>
       <td align="center" nowrap="nowrap">SWEA</td>
       <td><a href="https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AWEbScy6yS8DFAWs">D5</a> 동서양의 경계</td>
-      <td>그리디, 누적 합</td>
+      <td>그리디, 누적 합, 슬라이딩 윈도우</td>
       <td>그리디, 누적 합</td>
       <td align="center"><a href="../Algorithm/2026/06/12/SWEA_동서양의_경계/">github</a></td>
       <td align="center">-</td>
@@ -2139,7 +2139,7 @@
       <td align="center" nowrap="nowrap">1259</td>
       <td align="center" nowrap="nowrap">SWEA</td>
       <td><a href="https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AV18NaZqIt8CFAZN">D5</a> 금속막대</td>
-      <td>자료 구조</td>
+      <td>자료 구조, 연결 리스트</td>
       <td>자료 구조, 연결 리스트</td>
       <td align="center"><a href="../Algorithm/2026/05/28/SWEA_금속막대/">github</a></td>
       <td align="center">-</td>
@@ -2189,7 +2189,7 @@
       <td align="center" nowrap="nowrap">7534</td>
       <td align="center" nowrap="nowrap">SWEA</td>
       <td><a href="https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AWopE0K61xADFARx">D5</a> 스택 장인</td>
-      <td>스택</td>
+      <td>자료 구조, 스택</td>
       <td>스택</td>
       <td align="center"><a href="../Algorithm/2026/05/23/SWEA_스택_장인/">github</a></td>
       <td align="center">-</td>
@@ -2199,7 +2199,7 @@
       <td align="center" nowrap="nowrap">7991</td>
       <td align="center" nowrap="nowrap">SWEA</td>
       <td><a href="https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AWvQdg1KU3QDFASy">D5</a> 줄 세우기</td>
-      <td>그리디, 비둘기집 원리</td>
+      <td>그리디, 정렬, 비둘기집 원리</td>
       <td>그리디, 정렬</td>
       <td align="center"><a href="../Algorithm/2026/05/22/SWEA_줄_세우기/">github</a></td>
       <td align="center">-</td>
@@ -2239,8 +2239,8 @@
       <td align="center" nowrap="nowrap">-</td>
       <td align="center" nowrap="nowrap">프로그래머스</td>
       <td><a href="https://school.programmers.co.kr/learn/courses/30/lessons/118668">Lv3</a> 코딩 테스트 공부</td>
-      <td>DP(동적계획법), 데이크스트라</td>
-      <td>DP(동적계획법), 데이크스트라</td>
+      <td>DP, 데이크스트라</td>
+      <td>DP, 데이크스트라</td>
       <td align="center"><a href="../Algorithm/2026/05/18/프로그래머스_코딩_테스트_공부/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -2289,7 +2289,7 @@
       <td align="center" nowrap="nowrap">-</td>
       <td align="center" nowrap="nowrap">프로그래머스</td>
       <td><a href="https://school.programmers.co.kr/learn/courses/30/lessons/68646">Lv3</a> 풍선 터트리기</td>
-      <td>스택</td>
+      <td>자료 구조, 스택</td>
       <td>스택, Sorting, PriorityQueue</td>
       <td align="center"><a href="../Algorithm/2026/05/12/프로그래머스_풍선_터트리기/">github</a></td>
       <td align="center"><a href="https://velog.io/@dong20/Java-프로그래머스-풍선-터트리기">velog</a></td>
@@ -2339,7 +2339,7 @@
       <td align="center" nowrap="nowrap">-</td>
       <td align="center" nowrap="nowrap">프로그래머스</td>
       <td><a href="https://school.programmers.co.kr/learn/courses/30/lessons/72415?language=java">Lv3</a> 카드 짝 맞추기</td>
-      <td>시뮬레이션, DFS, BFS</td>
+      <td>시뮬레이션, DFS(백트래킹), BFS, 비트마스킹</td>
       <td>시뮬레이션, 백트래킹 설계</td>
       <td align="center"><a href="../Algorithm/2026/05/07/프로그래머스_카드_짝_맞추기/">github</a></td>
       <td align="center"><a href="https://velog.io/@dong20/Java-프로그래머스-카드-짝-맞추기">velog</a></td>
