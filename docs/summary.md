@@ -1,5 +1,18 @@
 # 📅 Algorithm Solve Log
 
+### 🚀 2027-01-01 | Platinum Ⅲ [상어의 저녁식사](https://www.acmicpc.net/problem/1671)
+
+> 플랫폼: BaekJoon <br>
+> 알고리즘: 이분 매칭
+
+**💡 풀이 핵심(Core Logic):**
+
+* **관계 정의:** 상어들의 관계를 그래프 간선으로 표현하는 것이 핵심
+
+**🔗 기록:** [github](../Algorithm/2027/01/01/BaekJoon_상어의_저녁식사/)
+
+---
+
 ### 🚀 2026-12-31 | Platinum Ⅳ [열혈강호](https://www.acmicpc.net/problem/11375)
 
 > 플랫폼: BaekJoon <br>
