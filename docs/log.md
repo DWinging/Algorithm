@@ -1070,7 +1070,7 @@
       <td align="center" nowrap="nowrap">프로그래머스</td>
       <td><a href="https://school.programmers.co.kr/learn/courses/30/lessons/12920">Lv3</a> 선입 선출 스케줄링</td>
       <td>이분 탐색</td>
-      <td>파라메트릭 서치</td>
+      <td>매개 변수 탐색</td>
       <td align="center"><a href="../Algorithm/2026/09/16/프로그래머스_선입_선출_스케줄링/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -1150,7 +1150,7 @@
       <td align="center" nowrap="nowrap">Codeforces</td>
       <td><a href="https://codeforces.com/problemset/problem/1526/C2">1600</a> Potions (Hard Version)</td>
       <td>자료 구조, 그리디</td>
-      <td>자료 구조 그리디</td>
+      <td>자료 구조, 그리디</td>
       <td align="center"><a href="../Algorithm/2026/09/08/Codeforces_Potions_(Hard_Version)/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -1168,7 +1168,7 @@
       <td align="center" nowrap="nowrap">26-09-06</td>
       <td align="center" nowrap="nowrap">1363B</td>
       <td align="center" nowrap="nowrap">Codeforces</td>
-      <td><a href="https://codeforces.com/problemset/problem/1363/B">1400</a> SubSequence Hate</td>
+      <td><a href="https://codeforces.com/problemset/problem/1363/B">1400</a> Subsequence Hate</td>
       <td>구현</td>
       <td>구현, 압축</td>
       <td align="center"><a href="../Algorithm/2026/09/06/Codeforces_Subsequence_Hate/">github</a></td>
@@ -1218,7 +1218,7 @@
       <td align="center" nowrap="nowrap">26-09-01</td>
       <td align="center" nowrap="nowrap">1547E</td>
       <td align="center" nowrap="nowrap">Codeforces</td>
-      <td><a href="https://codeforces.com/problemset/problem/1547/E">1500</a> Air Conditioners</td>
+      <td><a href="https://codeforces.com/problemset/problem/1547/E">1500</a> Air Conditioner</td>
       <td>데이크스트라, DP</td>
       <td>데이크스트라, DP</td>
       <td align="center"><a href="../Algorithm/2026/09/01/Codeforces_Air_Conditioners/">github</a></td>
@@ -1420,7 +1420,7 @@
       <td align="center" nowrap="nowrap">프로그래머스</td>
       <td><a href="https://school.programmers.co.kr/learn/courses/30/lessons/64063/">Lv4</a> 호텔 방 배정</td>
       <td>희소 배열, 분리 집합, 자료 구조</td>
-      <td>희소 배열, 분리 집합</td>
+      <td>희소 배열, 분리 집합, 자료 구조</td>
       <td align="center"><a href="../Algorithm/2026/08/11/프로그래머스_호텔_방_배정/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -1590,7 +1590,7 @@
       <td align="center" nowrap="nowrap">LeetCode</td>
       <td><a href="https://leetcode.com/problems/shortest-path-to-get-all-keys/description/">Hard</a> Shortest Path to Get All Keys</td>
       <td>그래프 탐색, 비트마스킹</td>
-      <td>그래프, 비트마스킹, BFS</td>
+      <td>그래프 탐색, 비트마스킹, BFS</td>
       <td align="center"><a href="../Algorithm/2026/07/25/LeetCode_Shortest_Path_to_Get_All_Keys/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -1600,7 +1600,7 @@
       <td align="center" nowrap="nowrap">LeetCode</td>
       <td><a href="https://leetcode.com/problems/shortest-path-visiting-all-nodes/description/">Hard</a> Shortest Path Visiting All Nodes</td>
       <td>그래프 탐색, 비트마스킹</td>
-      <td>그래프, 비트마스킹, BFS</td>
+      <td>그래프 탐색, 비트마스킹, BFS</td>
       <td align="center"><a href="../Algorithm/2026/07/24/LeetCode_Shortest_Path_Visiting_All_Nodes/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -1748,9 +1748,9 @@
       <td align="center" nowrap="nowrap">26-07-08</td>
       <td align="center" nowrap="nowrap">-</td>
       <td align="center" nowrap="nowrap">프로그래머스</td>
-      <td><a href="https://school.programmers.co.kr/learn/courses/30/lessons/49995">Lv4</a> 쿠기 구입</td>
+      <td><a href="https://school.programmers.co.kr/learn/courses/30/lessons/49995">Lv4</a> 쿠키 구입</td>
       <td>누적 합, 이분 탐색, 두 포인터</td>
-      <td>누적 합, 이분 탐색, 두 포인터</td>
+      <td>누적 합, 이분 탐색, 두 포인터, 고정 피벗과 선형 탐색</td>
       <td align="center"><a href="../Algorithm/2026/07/08/프로그래머스_쿠키_구입/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -1790,7 +1790,7 @@
       <td align="center" nowrap="nowrap">LeetCode</td>
       <td><a href="https://leetcode.com/problems/course-schedule-ii/description/">Medium</a> Course Schedule II</td>
       <td>그래프, 위상 정렬</td>
-      <td>DFS, 위상 정렬</td>
+      <td>위상 정렬</td>
       <td align="center"><a href="../Algorithm/2026/07/04/LeetCode_Course_Schedule_ii/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -1840,7 +1840,7 @@
       <td align="center" nowrap="nowrap">LeetCode</td>
       <td><a href="https://leetcode.com/problems/zigzag-conversion/description/">Medium</a> Zigzag Conversion</td>
       <td>문자열, 수학</td>
-      <td>규칙찾기</td>
+      <td>규칙 찾기</td>
       <td align="center"><a href="../Algorithm/2026/06/29/LeetCode_Zigzag_Conversion/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -1858,9 +1858,9 @@
       <td align="center" nowrap="nowrap">26-06-26</td>
       <td align="center" nowrap="nowrap">4050</td>
       <td align="center" nowrap="nowrap">SWEA</td>
-      <td><a href="https://swexpertacademy.com/main/code/problem/problemDetail.do?problemLevel=4&amp;contestProbId=AWIseXoKEUcDFAWN">D4</a> 재관이의 대량 할인</td>
+      <td><a href="https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AWIseXoKEUcDFAWN">D4</a> 재관이의 대량 할인</td>
       <td>그리디</td>
-      <td>그리디</td>
+      <td>그리디, 정렬</td>
       <td align="center"><a href="../Algorithm/2026/06/26/SWEA_재관이의_대량_할인/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -1890,7 +1890,7 @@
       <td align="center" nowrap="nowrap">SWEA</td>
       <td><a href="https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AWLv-yZah48DFAVV">D4</a> 콩 많이 심기</td>
       <td>그리디, 수학</td>
-      <td>그리디, 수학, 격자그래프</td>
+      <td>그리디, 수학, 격자 그래프</td>
       <td align="center"><a href="../Algorithm/2026/06/23/SWEA_콩_많이_심기/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -1978,9 +1978,9 @@
       <td align="center" nowrap="nowrap">26-06-14</td>
       <td align="center" nowrap="nowrap">1231</td>
       <td align="center" nowrap="nowrap">SWEA</td>
-      <td><a href="https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AV140YnqAIECFAYD&amp;">D4</a> 중위순회</td>
+      <td><a href="https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AV140YnqAIECFAYD">D4</a> 중위순회</td>
       <td>재귀, 트리</td>
-      <td>트리, 재귀, 트리 순회</td>
+      <td>재귀, 트리, 트리 순회</td>
       <td align="center"><a href="../Algorithm/2026/06/14/SWEA_중위순회/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -2000,7 +2000,7 @@
       <td align="center" nowrap="nowrap">SWEA</td>
       <td><a href="https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AWEbScy6yS8DFAWs">D5</a> 동서양의 경계</td>
       <td>그리디, 누적 합, 슬라이딩 윈도우</td>
-      <td>그리디, 누적 합</td>
+      <td>그리디, 누적 합, 슬라이딩 윈도우</td>
       <td align="center"><a href="../Algorithm/2026/06/12/SWEA_동서양의_경계/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -2060,7 +2060,7 @@
       <td align="center" nowrap="nowrap">SWEA</td>
       <td><a href="https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AXMCcO16Vi8DFAWv">D5</a> 초밥 식사</td>
       <td>정렬, 그리디</td>
-      <td>정렬, 그리디</td>
+      <td>정렬, 그리디, 기회 비용</td>
       <td align="center"><a href="../Algorithm/2026/06/05/SWEA_초밥_식사/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -2110,7 +2110,7 @@
       <td align="center" nowrap="nowrap">SWEA</td>
       <td><a href="https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AW-hfS2qgA0DFAVg">D6</a> 백화점</td>
       <td>자료 구조, 덱, 두 포인터, 누적 합</td>
-      <td>덱, LazyDelete, 두 포인터, 누적 합</td>
+      <td>덱, Lazy Delete, 두 포인터, 누적 합</td>
       <td align="center"><a href="../Algorithm/2026/05/31/SWEA_백화점/">github</a></td>
       <td align="center"><a href="https://velog.io/@dong20/Java-SWEA-백화점">velog</a></td>
     </tr>
@@ -2140,7 +2140,7 @@
       <td align="center" nowrap="nowrap">SWEA</td>
       <td><a href="https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AV18NaZqIt8CFAZN">D5</a> 금속막대</td>
       <td>자료 구조, 연결 리스트</td>
-      <td>자료 구조, 연결 리스트</td>
+      <td>자료 구조, 연결 리스트, 포인터 매핑</td>
       <td align="center"><a href="../Algorithm/2026/05/28/SWEA_금속막대/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -2200,7 +2200,7 @@
       <td align="center" nowrap="nowrap">SWEA</td>
       <td><a href="https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AWvQdg1KU3QDFASy">D5</a> 줄 세우기</td>
       <td>그리디, 정렬, 비둘기집 원리</td>
-      <td>그리디, 정렬</td>
+      <td>그리디, 정렬, 사전 순서</td>
       <td align="center"><a href="../Algorithm/2026/05/22/SWEA_줄_세우기/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -2230,7 +2230,7 @@
       <td align="center" nowrap="nowrap">프로그래머스</td>
       <td><a href="https://school.programmers.co.kr/learn/courses/30/lessons/133500">Lv3</a> 등대</td>
       <td>트리, 트리 DP, BFS, DFS</td>
-      <td>트리, DP</td>
+      <td>트리 DP</td>
       <td align="center"><a href="../Algorithm/2026/05/19/프로그래머스_등대/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -2250,7 +2250,7 @@
       <td align="center" nowrap="nowrap">SWEA</td>
       <td><a href="https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AZyNVrgKAVXHBIRj">D4</a> 트리 바꾸기</td>
       <td>트리</td>
-      <td>트리</td>
+      <td>트리, 문제의 핵심 요지 파악</td>
       <td align="center"><a href="../Algorithm/2026/05/17/SWEA_트리_바꾸기/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -2280,7 +2280,7 @@
       <td align="center" nowrap="nowrap">SWEA</td>
       <td><a href="https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AV4xuqCqBeUDFAUx">D6</a> 인수의 생일 파티</td>
       <td>데이크스트라, SPFA</td>
-      <td>데이크스트라, SPFA, 모듈화</td>
+      <td>데이크스트라, 역방향 간선, 객체지향 모듈화, SPFA</td>
       <td align="center"><a href="../Algorithm/2026/05/13/SWEA_인수의_생일_파티/">github</a></td>
       <td align="center"><a href="https://velog.io/@dong20/Java-SWEA-인수의-생일-파티">velog</a></td>
     </tr>
@@ -2290,7 +2290,7 @@
       <td align="center" nowrap="nowrap">프로그래머스</td>
       <td><a href="https://school.programmers.co.kr/learn/courses/30/lessons/68646">Lv3</a> 풍선 터트리기</td>
       <td>자료 구조, 스택</td>
-      <td>스택, Sorting, PriorityQueue</td>
+      <td>스택, Sorting, PriorityQueue, Lazy-delete</td>
       <td align="center"><a href="../Algorithm/2026/05/12/프로그래머스_풍선_터트리기/">github</a></td>
       <td align="center"><a href="https://velog.io/@dong20/Java-프로그래머스-풍선-터트리기">velog</a></td>
     </tr>
@@ -2300,7 +2300,7 @@
       <td align="center" nowrap="nowrap">코드트리</td>
       <td><a href="https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-search-terms-and-prefixes/description">Medium</a> 검색어와 접두사</td>
       <td>트라이</td>
-      <td>LCRS, 모듈화</td>
+      <td>트라이, LCRS, 모듈화</td>
       <td align="center"><a href="../Algorithm/2026/05/11/코드트리_검색어와_접두사/">github</a></td>
       <td align="center"><a href="https://velog.io/@dong20/Java-코드트리-검색어와-접두사">velog</a></td>
     </tr>
@@ -2310,7 +2310,7 @@
       <td align="center" nowrap="nowrap">SWEA</td>
       <td><a href="https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AV_6pTXqsXUDFAWS">D5</a> 홍준이의 사전 놀이</td>
       <td>트라이</td>
-      <td>정적 할당</td>
+      <td>트라이, 정적 할당</td>
       <td align="center"><a href="../Algorithm/2026/05/10/SWEA_홍준이의_사전놀이/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -2330,7 +2330,7 @@
       <td align="center" nowrap="nowrap">LeetCode</td>
       <td><a href="https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/description/">Medium</a> Construct Binary Tree from Preorder and Inorder Traversal</td>
       <td>트리, 분할 정복, 재귀</td>
-      <td>분할 정복, 트리에서의 순회</td>
+      <td>트리, 분할 정복, 트리에서의 순회</td>
       <td align="center"><a href="../Algorithm/2026/05/08/leetCode_Construct%20Binary%20Tree%20from%20Preorder%20and%20Inorder%20Traversal/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -2340,7 +2340,7 @@
       <td align="center" nowrap="nowrap">프로그래머스</td>
       <td><a href="https://school.programmers.co.kr/learn/courses/30/lessons/72415?language=java">Lv3</a> 카드 짝 맞추기</td>
       <td>시뮬레이션, DFS(백트래킹), BFS, 비트마스킹</td>
-      <td>시뮬레이션, 백트래킹 설계</td>
+      <td>시뮬레이션, 백트래킹 설계, 객체지향적 상태 제어, 함수 모듈화의 역설</td>
       <td align="center"><a href="../Algorithm/2026/05/07/프로그래머스_카드_짝_맞추기/">github</a></td>
       <td align="center"><a href="https://velog.io/@dong20/Java-프로그래머스-카드-짝-맞추기">velog</a></td>
     </tr>
@@ -2358,7 +2358,7 @@
       <td align="center" nowrap="nowrap">26-05-05</td>
       <td align="center" nowrap="nowrap">1849</td>
       <td align="center" nowrap="nowrap">SWEA</td>
-      <td><a href="https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AV5LeQJqDpwDFAXc">D6</a> 영준이의 무게 측정</td>
+      <td><a href="https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AV5LeQJqDpwDFAXc">D6</a> 영준이의 무게측정</td>
       <td>분리 집합, 가중치 분리 집합</td>
       <td>가중치 갱신 타이밍, 경로 압축, 수학적 역산</td>
       <td align="center"><a href="../Algorithm/2026/05/05/SWEA_영준이의_무게측정/">github</a></td>

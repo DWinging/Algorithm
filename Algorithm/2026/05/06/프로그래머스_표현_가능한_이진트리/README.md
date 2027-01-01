@@ -1,4 +1,4 @@
-### 프로그래머스 Lv3 [표현 가능한 이진트리](https://school.programmers.co.kr/learn/courses/30/lessons/150367?language=cpp#) (c++)
+### 프로그래머스 Lv3 [표현 가능한 이진 트리](https://school.programmers.co.kr/learn/courses/30/lessons/150367?language=cpp#) (c++)
 
 > **날짜:** 2026년 5월 6일 <br>
 > **알고리즘:** 분할 정복, 비트마스킹 <br>

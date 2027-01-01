@@ -1,4 +1,4 @@
-### Codeforces 1600 [Zero-Sum prefixes](https://codeforces.com/problemset/problem/1748/C) (Java)
+### Codeforces 1600 [Zero-Sum Prefixes](https://codeforces.com/problemset/problem/1748/C) (Java)
 
 > **날짜:** 2026년 8월 29일 <br>
 > **알고리즘:** 누적 합, 자료 구조, DP, 그리디<br>

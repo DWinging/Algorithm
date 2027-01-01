@@ -1,4 +1,4 @@
-### SWEA 3135 [홍준이의 사전 놀이](https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AV_6pTXqsXUDFAWS&categoryId=AV_6pTXqsXUDFAWS&categoryType=CODE&problemTitle=%EC%82%AC%EC%A0%84&orderBy=FIRST_REG_DATETIME&selectCodeLang=ALL&select-1=&pageSize=10&pageIndex=1) (Java)
+### SWEA 3135 [홍준이의 사전 놀이](https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AV_6pTXqsXUDFAWS) (Java)
 
 > **날짜:** 2026년 5월 10일 <br>
 > **알고리즘:** 트라이 <br>

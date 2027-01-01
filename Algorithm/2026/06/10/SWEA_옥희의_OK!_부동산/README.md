@@ -1,4 +1,4 @@
-### SWEA 7812 [옥희의 OK! 부동산](https://swexpertacademy.com/main/code/problem/problemDetail.do?problemLevel=5&contestProbId=AWslJ57qFS0DFASy) (c++)
+### SWEA 7812 [옥희의 OK! 부동산](https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AWslJ57qFS0DFASy) (c++)
 
 > **날짜:** 2026년 6월 10일 <br>
 > **알고리즘:** 두 포인터 <br>

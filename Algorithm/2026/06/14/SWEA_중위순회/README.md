@@ -1,4 +1,4 @@
-### SWEA 1231 [중위순회](https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AV140YnqAIECFAYD&) (Java)
+### SWEA 1231 [중위순회](https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AV140YnqAIECFAYD) (Java)
 
 > **날짜:** 2026년 06월 14일 <br>
 > **알고리즘:** 재귀, 트리 <br>

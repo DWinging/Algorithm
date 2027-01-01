@@ -2446,7 +2446,7 @@
 
 ---
 
-### 🚀 2026-06-25 | D4 [빠른 전화번호 키패드](https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AWLL7kaaAPsDFAUW)
+### 🚀 2026-06-25 | D4 [빠른 휴대전화 키패드](https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AWLL7kaaAPsDFAUW)
 
 > 플랫폼: SWEA <br>
 > 알고리즘: 트라이
@@ -2594,7 +2594,7 @@
 
 ---
 
-### 🚀 2026-06-14 | D4 [중위순회](https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AV140YnqAIECFAYD&)
+### 🚀 2026-06-14 | D4 [중위순회](https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AV140YnqAIECFAYD)
 
 > 플랫폼: SWEA <br>
 > 알고리즘: 재귀, 트리
@@ -3101,7 +3101,7 @@
 
 ---
 
-### 🚀 2026-05-08 | mid [Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/description/)
+### 🚀 2026-05-08 | Medium [Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/description/)
 
 > 플랫폼: LeetCode <br>
 > 알고리즘: 트리, 분할 정복, 재귀
@@ -3204,7 +3204,7 @@
 
 ---
 
-### 🚀 2026-04-30 | D4 [점프 놀이 (19004)](https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AYtrEOraDk0DFAR-)
+### 🚀 2026-04-30 | D4 [점프 놀이](https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AYtrEOraDk0DFAR-)
 
 > 플랫폼: SWEA <br>
 > 알고리즘: DP, DFS

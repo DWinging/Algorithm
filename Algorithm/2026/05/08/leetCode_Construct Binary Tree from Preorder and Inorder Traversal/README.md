@@ -1,4 +1,4 @@
-## LeetCode MID [Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/description/) (c++, Java)
+## LeetCode Medium [Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/description/) (c++, Java)
 
 > **날짜:** 2026년 5월 8일
 > **알고리즘:** 트리, 분할 정복, 재귀
