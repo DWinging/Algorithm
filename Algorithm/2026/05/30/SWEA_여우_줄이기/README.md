@@ -1,9 +1,9 @@
 ### SWEA 25838 [여우 줄이기](https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AZtxnSyquD7HBIQE) (Java)
 
 > **날짜:** 2026년 5월 30일 <br>
-> **알고리즘:** 자료구조, Stack<br>
+> **알고리즘:** 자료 구조, 스택<br>
 > **언어:**  Java <br>
-> **핵심 키워드:** stack 
+> **핵심 키워드:** stack
 
 ## 📌 문제 개요
 

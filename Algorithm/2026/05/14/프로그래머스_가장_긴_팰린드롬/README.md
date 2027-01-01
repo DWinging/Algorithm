@@ -1,7 +1,7 @@
 ### 프로그래머스 Lv3 [가장 긴 팰린드롬](https://school.programmers.co.kr/learn/courses/30/lessons/12904) (Java)
 
 > **날짜:** 2026년 5월 14일 <br>
-> **알고리즘:** DP(동적 계획법)<br>
+> **알고리즘:** DP<br>
 > **언어:** Java <br>
 > **핵심 키워드:** DP, 팰린드롬
 

@@ -1,7 +1,7 @@
 ### Codeforces 1600 [Zero-Sum prefixes](https://codeforces.com/problemset/problem/1748/C) (Java)
 
 > **날짜:** 2026년 8월 29일 <br>
-> **알고리즘:** 누적 합, 자료구조, DP, 그리디<br>
+> **알고리즘:** 누적 합, 자료 구조, DP, 그리디<br>
 > **언어:**  Java <br>
 > **핵심 키워드:** 누적 합, 빈도 수 카운팅, 그리디
 

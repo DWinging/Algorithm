@@ -1,9 +1,9 @@
 ### LeetCode 2246 [Longest Path With Different Adjacent Characters](https://leetcode.com/problems/longest-path-with-different-adjacent-characters/description/) (Java)
 
 > **날짜:** 2026년 7월 15일 <br>
-> **알고리즘:** 트리에서의 DP, DFS <br>
+> **알고리즘:** 트리 DP, DFS <br>
 > **언어:**  Java <br>
-> **핵심 키워드:** 트리에서의 DP, DFS
+> **핵심 키워드:** 트리 DP, DFS
 
 ## 📌 문제 개요
 

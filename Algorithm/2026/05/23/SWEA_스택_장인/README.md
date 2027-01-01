@@ -1,9 +1,9 @@
 ### SWEA 7534 [스택 장인](https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AWopE0K61xADFARx) (Java)
 
 > **날짜:** 2026년 5월 23일 <br>
-> **알고리즘:** Stack, 자료구조 <br>
+> **알고리즘:** 스택, 자료 구조 <br>
 > **언어:**  Java <br>
-> **핵심 키워드:** Stack 
+> **핵심 키워드:** 스택
 
 ## 📌 문제 개요
 

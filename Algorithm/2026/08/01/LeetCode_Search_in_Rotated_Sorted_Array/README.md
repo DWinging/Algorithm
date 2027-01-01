@@ -1,9 +1,9 @@
 ### LeetCode 33 [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/description/) (Java)
 
 > **날짜:** 2026년 08월 01일 <br>
-> **알고리즘:** 이진 탐색 <br>
+> **알고리즘:** 이분 탐색 <br>
 > **언어:**  Java <br>
-> **핵심 키워드:** 이진 탐색
+> **핵심 키워드:** 이분 탐색
 
 ## 📌 문제 개요
 

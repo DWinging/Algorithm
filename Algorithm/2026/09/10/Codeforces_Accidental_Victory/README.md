@@ -1,9 +1,9 @@
 ### Codeforces 1490E [Accidental Victory](https://codeforces.com/problemset/problem/1490/E) (Java)
 
 > **날짜:** 2026년 9월 10일 <br>
-> **알고리즘:** 정렬, 자료구조, 그리디 <br>
+> **알고리즘:** 정렬, 자료 구조, 그리디 <br>
 > **언어:**  Java <br>
-> **핵심 키워드:** 정렬, 자료구조, 그리디
+> **핵심 키워드:** 정렬, 자료 구조, 그리디
 
 ## 📌 문제 개요
 

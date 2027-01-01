@@ -1,9 +1,9 @@
 ### 프로그래머스 [풍선 터트리기](https://school.programmers.co.kr/learn/courses/30/lessons/68646) (Java)
 
 > **날짜:** 2026년 5월 12일 <br>
-> **알고리즘:** Stack, 자료구조<br>
+> **알고리즘:** 스택, 자료 구조<br>
 > **언어:**  Java <br>
-> **핵심 키워드:**  Stack, Sorting, PriorityQueue, Lazy-delete
+> **핵심 키워드:**  스택, Sorting, PriorityQueue, Lazy-delete
 
 ## 📌 문제 개요
 

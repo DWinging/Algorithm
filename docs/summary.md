@@ -29,7 +29,7 @@
 ### 🚀 2026-12-30 | Platinum Ⅲ [열혈강호 3](https://www.acmicpc.net/problem/11377)
 
 > 플랫폼: BaekJoon <br>
-> 알고리즘: 그래프, Flows
+> 알고리즘: 그래프, 유량
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -42,7 +42,7 @@
 ### 🚀 2026-12-29 | Platinum Ⅲ [도시 왕복하기 2](https://www.acmicpc.net/problem/2316)
 
 > 플랫폼: BaekJoon <br>
-> 알고리즘: 그래프, Flows
+> 알고리즘: 그래프, 유량
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -55,7 +55,7 @@
 ### 🚀 2026-12-28 | Platinum Ⅳ [파티](https://www.acmicpc.net/problem/2367)
 
 > 플랫폼: BaekJoon <br>
-> 알고리즘: 그래프, Flows
+> 알고리즘: 그래프, 유량
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -68,20 +68,20 @@
 ### 🚀 2026-12-27 | Platinum Ⅳ [도시 왕복하기 1](https://www.acmicpc.net/problem/17412)
 
 > 플랫폼: BaekJoon <br>
-> 알고리즘: 그래프, Flows
+> 알고리즘: 그래프, 유량
 
 **💡 풀이 핵심(Core Logic):**
 
 * **네트워크 플로우:** 각 간선의 용량을 1로 설정하여 서로 다른 경로로 이동할 수 있는 최대 횟수를 구하는 것이 핵심
 
-**🔗 기록:** [github](../Algorithm/2026/12/28/BaekJoon_도시_왕복하기_1/)
+**🔗 기록:** [github](../Algorithm/2026/12/27/BaekJoon_도시_왕복하기_1/)
 
 ---
 
 ### 🚀 2026-12-26 | Platinum Ⅲ [여행사 운영하기](https://www.acmicpc.net/problem/22961)
 
 > 플랫폼: BaekJoon <br>
-> 알고리즘: 그래프, SCC, DAG, DP
+> 알고리즘: 그래프, 강한 연결 요소, 방향 비순환 그래프, DP
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -95,7 +95,7 @@
 ### 🚀 2026-12-25 | Platinum Ⅲ [맛집 탐방](https://www.acmicpc.net/problem/20560)
 
 > 플랫폼: BaekJoon <br>
-> 알고리즘: SCC, DAG, 그래프, DP
+> 알고리즘: 강한 연결 요소, 방향 비순환 그래프, 그래프, DP
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -108,7 +108,7 @@
 ### 🚀 2026-12-24 | Platinum Ⅱ [ATM](https://www.acmicpc.net/problem/4013)
 
 > 플랫폼: BaekJoon <br>
-> 알고리즘: SCC, DP, DAG, 위상 정렬, 그래프
+> 알고리즘: 강한 연결 요소, DP, 방향 비순환 그래프, 위상 정렬, 그래프
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -121,7 +121,7 @@
 ### 🚀 2026-12-23 | Platinum Ⅱ [Раскраска в три цвета](https://www.acmicpc.net/problem/21481)
 
 > 플랫폼: BaekJoon <br>
-> 알고리즘: SCC, 그래프, 2-SAT
+> 알고리즘: 강한 연결 요소, 그래프, 2-sat
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -134,7 +134,7 @@
 ### 🚀 2026-12-22 | Platinum Ⅱ [사랑과 전쟁](https://www.acmicpc.net/problem/4230)
 
 > 플랫폼: BaekJoon <br>
-> 알고리즘: SCC, 그래프, 2-SAT
+> 알고리즘: 강한 연결 요소, 그래프, 2-sat
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -147,7 +147,7 @@
 ### 🚀 2026-12-21 | Platinum Ⅲ [요가 수업](https://www.acmicpc.net/problem/27503)
 
 > 플랫폼: BaekJoon <br>
-> 알고리즘: SCC, 그래프, 2-SAT
+> 알고리즘: 강한 연결 요소, 그래프, 2-sat
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -160,7 +160,7 @@
 ### 🚀 2026-12-20 | Platinum Ⅳ [호텔 관리](https://www.acmicpc.net/problem/16915)
 
 > 플랫폼: BaekJoon <br>
-> 알고리즘: 그래프, SCC, 2-SAT
+> 알고리즘: 그래프, 강한 연결 요소, 2-sat
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -173,7 +173,7 @@
 ### 🚀 2026-12-19 | Platinum Ⅳ [하우스 M.D.](https://www.acmicpc.net/problem/1217)
 
 > 플랫폼: BaekJoon <br>
-> 알고리즘: 그래프, SCC, 2-SAT
+> 알고리즘: 그래프, 강한 연결 요소, 2-sat
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -186,7 +186,7 @@
 ### 🚀 2026-12-18 | Platinum Ⅳ [가위바위보](https://www.acmicpc.net/problem/2207)
 
 > 플랫폼: BaekJoon <br>
-> 알고리즘: SCC, 2-SAT, 그래프
+> 알고리즘: 강한 연결 요소, 2-sat, 그래프
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -199,7 +199,7 @@
 ### 🚀 2026-12-17 | Platinum Ⅳ [세진 바이러스](https://www.acmicpc.net/problem/15783)
 
 > 플랫폼: BaekJoon <br>
-> 알고리즘: SCC, DAG, 그래프
+> 알고리즘: 강한 연결 요소, 방향 비순환 그래프, 그래프
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -212,7 +212,7 @@
 ### 🚀 2026-12-16 | Platinum Ⅳ [그래프의 싱크](https://www.acmicpc.net/problem/6543)
 
 > 플랫폼: BaekJoon <br>
-> 알고리즘: SCC, DAG, 그래프
+> 알고리즘: 강한 연결 요소, 방향 비순환 그래프, 그래프
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -225,7 +225,7 @@
 ### 🚀 2026-12-15 | Platinum Ⅳ [축구 전술](https://www.acmicpc.net/problem/3977)
 
 > 플랫폼: BaekJoon <br>
-> 알고리즘: SCC, 그래프 탐색
+> 알고리즘: 강한 연결 요소, 그래프 탐색
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -238,7 +238,7 @@
 ### 🚀 2026-12-14 | Platinum Ⅳ [도미노](https://www.acmicpc.net/problem/4196)
 
 > 플랫폼: BaekJoon <br>
-> 알고리즘: 그래프, SCC, 위상 정렬, DAG
+> 알고리즘: 그래프, 강한 연결 요소, 위상 정렬, 방향 비순환 그래프
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -251,7 +251,7 @@
 ### 🚀 2026-12-13 | Platinum Ⅴ [즉흥 여행 (Easy)](https://www.acmicpc.net/problem/26146)
 
 > 플랫폼: BaekJoon <br>
-> 알고리즘: SCC, 그래프 이론
+> 알고리즘: 강한 연결 요소, 그래프
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -264,7 +264,7 @@
 ### 🚀 2026-12-12 | Platinum Ⅴ [경찰서](https://www.acmicpc.net/problem/1506)
 
 > 플랫폼: BaekJoon <br>
-> 알고리즘: 그래프, SCC
+> 알고리즘: 그래프, 강한 연결 요소
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -303,7 +303,7 @@
 ### 🚀 2026-12-09 | Gold Ⅱ [컬러볼](https://www.acmicpc.net/problem/10800)
 
 > 플랫폼: BaekJoon <br>
-> 알고리즘: 자료구조, 누적 합, 스택, 정렬, 스위핑
+> 알고리즘: 자료 구조, 누적 합, 스택, 정렬, 스위핑
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -329,7 +329,7 @@
 ### 🚀 2026-12-07 | Gold Ⅱ [철로](https://www.acmicpc.net/problem/13334)
 
 > 플랫폼: BaekJoon <br>
-> 알고리즘: 스위핑, 정렬, 자료구조, 우선순위 큐
+> 알고리즘: 스위핑, 정렬, 자료 구조, 우선순위 큐
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -355,7 +355,7 @@
 ### 🚀 2026-12-05 | Gold Ⅱ [국왕의 방문](https://www.acmicpc.net/problem/2982)
 
 > 플랫폼: BaekJoon <br>
-> 알고리즘: 다익스트라, 최단거리
+> 알고리즘: 데이크스트라, 최단 경로
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -368,7 +368,7 @@
 ### 🚀 2026-12-04 | Platinum Ⅴ [무술 연습](https://www.acmicpc.net/problem/1803)
 
 > 플랫폼: BaekJoon <br>
-> 알고리즘: 위상 정렬, DAG, 재귀
+> 알고리즘: 위상 정렬, 방향 비순환 그래프, 재귀
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -381,7 +381,7 @@
 ### 🚀 2026-12-03 | Platinum Ⅴ [일방통행](https://www.acmicpc.net/problem/1412)
 
 > 플랫폼: BaekJoon <br>
-> 알고리즘: 위상 정렬, DAG
+> 알고리즘: 위상 정렬, 방향 비순환 그래프
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -394,7 +394,7 @@
 ### 🚀 2026-12-02 | Gold Ⅰ [고속도로](https://www.acmicpc.net/problem/1884)
 
 > 플랫폼: BaekJoon <br>
-> 알고리즘: 다익스트라, 최단거리
+> 알고리즘: 데이크스트라, 최단 경로
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -407,7 +407,7 @@
 ### 🚀 2026-12-01 | Gold Ⅰ [변신 이동 게임](https://www.acmicpc.net/problem/15906)
 
 > 플랫폼: BaekJoon <br>
-> 알고리즘: 다익스트라, 최단거리
+> 알고리즘: 데이크스트라, 최단 경로
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -420,7 +420,7 @@
 ### 🚀 2026-11-30 | Gold Ⅱ [얼음 미로](https://www.acmicpc.net/problem/20926)
 
 > 플랫폼: BaekJoon <br>
-> 알고리즘: 다익스트라, 최단거리
+> 알고리즘: 데이크스트라, 최단 경로
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -433,7 +433,7 @@
 ### 🚀 2026-11-29 | Gold Ⅰ [놀이 공원](https://www.acmicpc.net/problem/1561)
 
 > 플랫폼: BaekJoon <br>
-> 알고리즘: 이분 탐색, 파라매트릭 서치
+> 알고리즘: 이분 탐색, 매개 변수 탐색
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -446,7 +446,7 @@
 ### 🚀 2026-11-28 | Gold Ⅱ [도토리 숨기기](https://www.acmicpc.net/problem/15732)
 
 > 플랫폼: BaekJoon <br>
-> 알고리즘: 이분 탐색, 파라매트릭 서치
+> 알고리즘: 이분 탐색, 매개 변수 탐색
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -485,7 +485,7 @@
 ### 🚀 2026-11-25 | Platinum Ⅴ [사탕나무](https://www.acmicpc.net/problem/23089)
 
 > 플랫폼: BaekJoon <br>
-> 알고리즘: 트리, 트리에서의 DP
+> 알고리즘: 트리, 트리 DP
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -498,7 +498,7 @@
 ### 🚀 2026-11-24 | Platinum Ⅴ [내 왼손에는 흑염룡이 잠들어 있다](https://www.acmicpc.net/problem/13016)
 
 > 플랫폼: BaekJoon <br>
-> 알고리즘: 트리, 트리에서의 DP
+> 알고리즘: 트리, 트리 DP
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -511,7 +511,7 @@
 ### 🚀 2026-11-23 | Platinum Ⅴ [로스팅하는 엠마도 바리스타입니다](https://www.acmicpc.net/problem/15647)
 
 > 플랫폼: BaekJoon <br>
-> 알고리즘: 트리, 트리에서의 DP
+> 알고리즘: 트리, 트리 DP
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -525,7 +525,7 @@
 ### 🚀 2026-11-22 | Gold Ⅱ [뉴스 전하기](https://acmicpc.net/problem/1135)
 
 > 플랫폼: BaekJoon <br>
-> 알고리즘: 트리, 트리에서의 DP, 정렬, 그리디
+> 알고리즘: 트리, 트리 DP, 정렬, 그리디
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -538,7 +538,7 @@
 ### 🚀 2026-11-21 | Platinum Ⅴ [중앙 트리](https://acmicpc.net/problem/7812)
 
 > 플랫폼: BaekJoon <br>
-> 알고리즘: 트리, 트리에서의 DP
+> 알고리즘: 트리, 트리 DP
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -551,7 +551,7 @@
 ### 🚀 2026-11-20 | Gold Ⅲ [시루의 백화점 구경](https://acmicpc.net/problem/25307)
 
 > 플랫폼: BaekJoon <br>
-> 알고리즘: BFS, 그래프 탐색, 최단 거리
+> 알고리즘: BFS, 그래프 탐색, 최단 경로
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -596,14 +596,14 @@
 
 * **변경 위치 기록:** 0에서 1을 바꾸는 위치를 관리한다.
 
-**🔗 기록:** [github](../Algorithm/2026/11/18/Codeforces_Hard_Process/)
+**🔗 기록:** [github](../Algorithm/2026/11/17/Codeforces_Hard_Process/)
 
 ---
 
 ### 🚀 2026-11-16 | 1700 [Mouse Hunt](https://codeforces.com/problemset/problem/1027/D)
 
 > 플랫폼: Codeforces <br>
-> 알고리즘: 그래프 탐색, DSU
+> 알고리즘: 그래프 탐색, 분리 집합
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -616,7 +616,7 @@
 ### 🚀 2026-11-15 | 1600 [The Two Routes](https://codeforces.com/problemset/problem/601/A)
 
 > 플랫폼: Codeforces <br>
-> 알고리즘: BFS, 최단 거리
+> 알고리즘: BFS, 최단 경로
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -681,7 +681,7 @@
 ### 🚀 2026-11-09 | 1800 [Labyrinth](https://codeforces.com/problemset/problem/1063/B)
 
 > 플랫폼: Codeforces <br>
-> 알고리즘: 0-1BFS, 그래프 탐색
+> 알고리즘: 0-1 BFS, 그래프 탐색
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -720,7 +720,7 @@
 ### 🚀 2026-11-06 | 1700 [Solve The Maze](https://codeforces.com/problemset/problem/1365/D)
 
 > 플랫폼: Codeforces <br>
-> 알고리즘: 그래프 이론, 그래프 탐색, BFS
+> 알고리즘: 그래프, 그래프 탐색, BFS
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -837,7 +837,7 @@
 ### 🚀 2026-10-28 | 1800 [Selling a Menagerie](https://codeforces.com/problemset/problem/1872/F)
 
 > 플랫폼: Codeforces <br>
-> 알고리즘: 정렬, DSU, 그래프
+> 알고리즘: 정렬, 분리 집합, 그래프
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -850,7 +850,7 @@
 ### 🚀 2026-10-27 | 1600 [Round Dance](https://codeforces.com/problemset/problem/1833/E)
 
 > 플랫폼: Codeforces <br>
-> 알고리즘: DSU
+> 알고리즘: 분리 집합
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -915,7 +915,7 @@
 ### 🚀 2026-10-22 | 2100 [Minimum spanning tree for each edge](https://codeforces.com/problemset/problem/609/E)
 
 > 플랫폼: Codeforces <br>
-> 알고리즘: DSU, MST, LCA, BFS, 트리, 자료구조
+> 알고리즘: 분리 집합, 최소 스패닝 트리, 최소 공통 조상, BFS, 트리, 자료 구조
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -928,7 +928,7 @@
 ### 🚀 2026-10-21 | 2000 [1-Trees and Queries](https://codeforces.com/problemset/problem/1304/E)
 
 > 플랫폼: Codeforces <br>
-> 알고리즘: 트리, LCA
+> 알고리즘: 트리, 최소 공통 조상
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -954,7 +954,7 @@
 ### 🚀 2026-10-19 | 1900 [Fools and Roads](https://codeforces.com/problemset/problem/191/C)
 
 > 플랫폼: Codeforces <br>
-> 알고리즘: 트리, LCA, BFS, 자료구조
+> 알고리즘: 트리, 최소 공통 조상, BFS, 자료 구조
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -993,7 +993,7 @@
 ### 🚀 2026-10-16 | 1600 [Igor and his way to work](https://codeforces.com/problemset/problem/793/B)
 
 > 플랫폼: Codeforces <br>
-> 알고리즘: BFS, 최단거리, 그래프 탐색
+> 알고리즘: BFS, 최단 경로, 그래프 탐색
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -1019,7 +1019,7 @@
 ### 🚀 2026-10-14 | 1600 [Social Network](https://codeforces.com/problemset/problem/1609/D)
 
 > 플랫폼: Codeforces <br>
-> 알고리즘: 정렬, 자료구조, 분리 집합, 그리디
+> 알고리즘: 정렬, 자료 구조, 분리 집합, 그리디
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -1136,7 +1136,7 @@
 ### 🚀 2026-10-04 | 1500 [Graph Composition](https://codeforces.com/problemset/problem/2060/E)
 
 > 플랫폼: Codeforces <br>
-> 알고리즘: 분리 집합, 그리디, 그래프 이론
+> 알고리즘: 분리 집합, 그리디, 그래프
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -1149,7 +1149,7 @@
 ### 🚀 2026-10-03 | 1500 [Equalize the Array](https://codeforces.com/problemset/problem/1490/F)
 
 > 플랫폼: Codeforces <br>
-> 알고리즘: 정렬, 자료구조, 수학, 그리디
+> 알고리즘: 정렬, 자료 구조, 수학, 그리디
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -1202,7 +1202,7 @@
 ### 🚀 2026-09-29 | 1500 [Cyclic Components](https://codeforces.com/problemset/problem/977/E)
 
 > 플랫폼: Codeforces <br>
-> 알고리즘: BFS, DFS, 그래프 이론, DSU
+> 알고리즘: BFS, DFS, 그래프, 분리 집합
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -1215,7 +1215,7 @@
 ### 🚀 2026-09-28 | 1600 [Fox And Names](https://codeforces.com/problemset/problem/510/C)
 
 > 플랫폼: Codeforces <br>
-> 알고리즘: 문자열, 그래프 이론, 위상 정렬
+> 알고리즘: 문자열, 그래프, 위상 정렬
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -1268,7 +1268,7 @@
 ### 🚀 2026-09-24 | 1400 [Epic Transformation](https://codeforces.com/problemset/problem/1506/D)
 
 > 플랫폼: Codeforces <br>
-> 알고리즘: 자료구조, 그리디
+> 알고리즘: 자료 구조, 그리디
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -1411,7 +1411,7 @@
 ### 🚀 2026-09-13 | 1300 [Sharky Surfing](https://codeforces.com/problemset/problem/2037/D)
 
 > 플랫폼: Codeforces <br>
-> 알고리즘: 그리디, 두 포인터, 자료구조
+> 알고리즘: 그리디, 두 포인터, 자료 구조
 
 **💡 풀이 핵심(Core Logic):**  
 
@@ -1450,7 +1450,7 @@
 ### 🚀 2026-09-10 | 1400 [Accidental Victory](https://codeforces.com/problemset/problem/1490/E)
 
 > 플랫폼: Codeforces <br>
-> 알고리즘: 정렬, 자료구조, 그리디
+> 알고리즘: 정렬, 자료 구조, 그리디
 
 **💡 풀이 핵심(Core Logic):**  
 
@@ -1476,7 +1476,7 @@
 ### 🚀 2026-09-08 | 1600 [Potions (Hard Version)](https://codeforces.com/problemset/problem/1526/C2)
 
 > 플랫폼: Codeforces <br>
-> 알고리즘: 자료구조, 그리디
+> 알고리즘: 자료 구조, 그리디
 
 **💡 풀이 핵심(Core Logic):**  
 
@@ -1543,7 +1543,7 @@
 ### 🚀 2026-09-03 | Lv3 [고고학 최고의 발견](https://school.programmers.co.kr/learn/courses/30/lessons/131702)
 
 > 플랫폼: 프로그래머스 <br>
-> 알고리즘: 백트래킹, 브루트포스, 그리디
+> 알고리즘: 백트래킹, 브루트포싱, 그리디
 
 **💡 풀이 핵심(Core Logic):**  
 
@@ -1569,7 +1569,7 @@
 ### 🚀 2026-09-01 | 1500 [Air Conditioner](https://codeforces.com/problemset/problem/1547/E)
 
 > 플랫폼: Codeforces <br>
-> 알고리즘: 다익스트라, DP
+> 알고리즘: 데이크스트라, DP
 
 **💡 풀이 핵심(Core Logic):**  
 
@@ -1582,7 +1582,7 @@
 ### 🚀 2026-08-31 | 1500 [Lunar New Year and a Wander](https://codeforces.com/problemset/problem/1106/D)
 
 > 플랫폼: Codeforces <br>
-> 알고리즘: 그래프 탐색, 자료구조
+> 알고리즘: 그래프 탐색, 자료 구조
 
 **💡 풀이 핵심(Core Logic):**  
 
@@ -1608,7 +1608,7 @@
 ### 🚀 2026-08-29 | 1600 [Zero-Sum Prefixes](https://codeforces.com/problemset/problem/1748/C)
 
 > 플랫폼: Codeforces <br>
-> 알고리즘: 누적 합, 자료구조, DP, 그리디
+> 알고리즘: 누적 합, 자료 구조, DP, 그리디
 
 **💡 풀이 핵심(Core Logic):**  
 
@@ -1700,7 +1700,7 @@
 ### 🚀 2026-08-21 | Lv4 [미로 탈출](https://school.programmers.co.kr/learn/courses/30/lessons/81304)
 
 > 플랫폼: 프로그래머스 <br>
-> 알고리즘: 다익스트라, 그래프 탐색, 비트마스킹
+> 알고리즘: 데이크스트라, 그래프 탐색, 비트마스킹
 
 **💡 풀이 핵심(Core Logic):**  
 
@@ -1765,7 +1765,7 @@
 ### 🚀 2026-08-16 | Medium [Cheapest Flights Within K Stops](https://leetcode.com/problems/cheapest-flights-within-k-stops/description/)
 
 > 플랫폼: LeetCode <br>
-> 알고리즘: 다익스트라
+> 알고리즘: 데이크스트라
 
 **💡 풀이 핵심(Core Logic):**  
 
@@ -1791,7 +1791,7 @@
 ### 🚀 2026-08-14 | - [해적 선장 코디](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/pirate-captain-coddy/description)
 
 > 플랫폼: 코드트리 <br>
-> 알고리즘: 시뮬레이션, 자료구조, 우선순위 큐
+> 알고리즘: 시뮬레이션, 자료 구조, 우선순위 큐
 
 **💡 풀이 핵심(Core Logic):** 
 
@@ -1831,7 +1831,7 @@
 ### 🚀 2026-08-11 | Lv4 [호텔 방 배정](https://school.programmers.co.kr/learn/courses/30/lessons/64063/)
 
 > 플랫폼: 프로그래머스 <br>
-> 알고리즘: 희소 배열, Union-Find, 자료구조
+> 알고리즘: 희소 배열, 분리 집합, 자료 구조
 
 **💡 풀이 핵심(Core Logic):** 
 
@@ -1870,7 +1870,7 @@
 ### 🚀 2026-08-08 | Medium [Maximum Number of Events That Can Be Attended](https://leetcode.com/problems/maximum-number-of-events-that-can-be-attended/description/)
 
 > 플랫폼: LeetCode <br>
-> 알고리즘: Union-Find
+> 알고리즘: 분리 집합
 
 **💡 풀이 핵심(Core Logic):** 
 
@@ -1883,7 +1883,7 @@
 ### 🚀 2026-08-07 | Medium [Path With Minimum Effort](https://leetcode.com/problems/path-with-minimum-effort/description/)
 
 > 플랫폼: LeetCode <br>
-> 알고리즘: 다익스트라
+> 알고리즘: 데이크스트라
 
 **💡 풀이 핵심(Core Logic):** 
 
@@ -1896,7 +1896,7 @@
 ### 🚀 2026-08-06 | Medium [Single Element in a Sorted Array](https://leetcode.com/problems/single-element-in-a-sorted-array/description/)
 
 > 플랫폼: LeetCode <br>
-> 알고리즘: 이진 탐색
+> 알고리즘: 이분 탐색
 
 **💡 풀이 핵심(Core Logic):** 
 
@@ -1922,7 +1922,7 @@
 ### 🚀 2026-08-04 | Lv3 [GPS](https://school.programmers.co.kr/learn/courses/30/lessons/1837/)
 
 > 플랫폼: 프로그래머스 <br>
-> 알고리즘: 다익스트라, 0-1 BFS
+> 알고리즘: 데이크스트라, 0-1 BFS
 
 **💡 풀이 핵심(Core Logic):** 
 
@@ -1948,7 +1948,7 @@
 ### 🚀 2026-08-02 | Medium [Search in Rotated Sorted Array II](https://leetcode.com/problems/search-in-rotated-sorted-array-ii/description/)
 
 > 플랫폼: LeetCode <br>
-> 알고리즘: 이진 탐색
+> 알고리즘: 이분 탐색
 
 **💡 풀이 핵심(Core Logic):** 
 
@@ -1962,7 +1962,7 @@
 ### 🚀 2026-08-01 | Medium [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/description/)
 
 > 플랫폼: LeetCode <br>
-> 알고리즘: 이진 탐색
+> 알고리즘: 이분 탐색
 
 **💡 풀이 핵심(Core Logic):** 
 
@@ -2002,7 +2002,7 @@
 ### 🚀 2026-07-29 | Medium [Divide Intervals Into Minimum Number of Groups](https://leetcode.com/problems/divide-intervals-into-minimum-number-of-groups/description/)
 
 > 플랫폼: LeetCode <br>
-> 알고리즘: 우선 순위 큐, 누적 합, 차분 배열 트릭
+> 알고리즘: 우선순위 큐, 누적 합, 차분 배열 트릭
 
 **💡 풀이 핵심(Core Logic):** 
 
@@ -2041,7 +2041,7 @@
 ### 🚀 2026-07-26 | Hard [Minimum Cost to Make at Least One Valid Path in a Grid](https://leetcode.com/problems/minimum-cost-to-make-at-least-one-valid-path-in-a-grid/description/)
 
 > 플랫폼: LeetCode <br>
-> 알고리즘: 그래프 탐색, 0-1 BFS, 다익스트라
+> 알고리즘: 그래프 탐색, 0-1 BFS, 데이크스트라
 
 **💡 풀이 핵심(Core Logic):** 
 
@@ -2137,7 +2137,7 @@
 ### 🚀 2026-07-19 | Lv4 [동굴 탐험](https://school.programmers.co.kr/learn/courses/30/lessons/67260)
 
 > 플랫폼: 프로그래머스 <br>
-> 알고리즘: BFS, 자료구조
+> 알고리즘: BFS, 자료 구조
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -2166,7 +2166,7 @@
 ### 🚀 2026-07-16 | hard [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/description/)
 
 > 플랫폼: LeetCode <br>
-> 알고리즘: 자료구조, 스택
+> 알고리즘: 자료 구조, 스택
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -2180,7 +2180,7 @@
 ### 🚀 2026-07-15 | hard [Longest Path With Different Adjacent Characters](https://leetcode.com/problems/longest-path-with-different-adjacent-characters/description/)
 
 > 플랫폼: LeetCode <br>
-> 알고리즘: 트리에서의 DP
+> 알고리즘: 트리 DP
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -2306,7 +2306,7 @@
 ### 🚀 2026-07-06 | Medium [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/description/)
 
 > 플랫폼: LeetCode <br>
-> 알고리즘: 자료구조, Union-Find
+> 알고리즘: 자료 구조, 분리 집합
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -2335,7 +2335,7 @@
 ### 🚀 2026-07-04 | Medium [Course Schedule II](https://leetcode.com/problems/course-schedule-ii/description/)
 
 > 플랫폼: LeetCode <br>
-> 알고리즘: 그리프 이론, 위상 정렬
+> 알고리즘: 그래프, 위상 정렬
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -2349,7 +2349,7 @@
 ### 🚀 2026-07-03 | Medium [Course Schedule](https://leetcode.com/problems/course-schedule/description/)
 
 > 플랫폼: LeetCode <br>
-> 알고리즘: 그리프 이론, 위상 정렬
+> 알고리즘: 그래프, 위상 정렬
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -2391,7 +2391,7 @@
 ### 🚀 2026-06-30 | Hard [Maximum Points After Collecting Coins From All Nodes](https://leetcode.com/problems/maximum-points-after-collecting-coins-from-all-nodes/description/)
 
 > 플랫폼: LeetCode <br>
-> 알고리즘: 트리, DFS, 연결리스트, DP
+> 알고리즘: 트리, DFS, 연결 리스트, DP
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -2503,7 +2503,7 @@
 ### 🚀 2026-06-21 | Lv3 [표 편집](https://school.programmers.co.kr/learn/courses/30/lessons/81303)
 
 > 플랫폼: 프로그래머스 <br>
-> 알고리즘: 연결리스트, 스택
+> 알고리즘: 연결 리스트, 스택
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -2755,7 +2755,7 @@
 ### 🚀 2026-06-01 | D5 [언덕길](https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AYxCewMqiqwDFASu)
 
 > 플랫폼: SWEA <br>
-> 알고리즘: LIS, 이분 탐색, DP
+> 알고리즘: 가장 긴 증가하는 부분 수열 문제, 이분 탐색, DP
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -2768,7 +2768,7 @@
 ### 🚀 2026-05-31 | D6 [백화점](https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AW-hfS2qgA0DFAVg)
 
 > 플랫폼: SWEA <br>
-> 알고리즘: 자료구조, 덱, 두 포인터, 누적 합
+> 알고리즘: 자료 구조, 덱, 두 포인터, 누적 합
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -2782,7 +2782,7 @@
 ### 🚀 2026-05-30 | D4 [여우 줄이기](https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AZtxnSyquD7HBIQE)
 
 > 플랫폼: SWEA <br>
-> 알고리즘: 자료구조, Stack
+> 알고리즘: 자료 구조, 스택
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -2808,7 +2808,7 @@
 ### 🚀 2026-05-28 | D5 [금속막대](https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AV18NaZqIt8CFAZN)
 
 > 플랫폼: SWEA <br>
-> 알고리즘: 자료구조, 연결 리스트
+> 알고리즘: 자료 구조, 연결 리스트
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -2823,7 +2823,7 @@
 ### 🚀 2026-05-27 | D5 [트리 흑백 색칠](https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AWO6esOKOKQDFAWw)
 
 > 플랫폼: SWEA <br>
-> 알고리즘: Tree, 트리에서의 DP
+> 알고리즘: 트리, 트리 DP
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -2863,7 +2863,7 @@
 ### 🚀 2026-05-24 | D5 [터널 속의 기차](https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AWVWh6zasSkDFAUO)
 
 > 플랫폼: SWEA <br>
-> 알고리즘: 두 포인터, 시물레이션
+> 알고리즘: 두 포인터, 시뮬레이션
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -2876,7 +2876,7 @@
 ### 🚀 2026-05-23 | D5 [스택 장인](https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AWopE0K61xADFARx)
 
 > 플랫폼: SWEA <br>
-> 알고리즘: Stack
+> 알고리즘: 스택
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -2889,7 +2889,7 @@
 ### 🚀 2026-05-22 | D5 [줄 세우기](https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AWvQdg1KU3QDFASy)
 
 > 플랫폼: SWEA <br>
-> 알고리즘: 그리디, 정렬, 비둘기 집의 원리
+> 알고리즘: 그리디, 정렬, 비둘기집 원리
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -2918,7 +2918,7 @@
 ### 🚀 2026-05-20 | D6 [트리 복구](https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AXJZ-XXKCb0DFAU3)
 
 > 플랫폼: SWEA <br>
-> 알고리즘: Tree, 위상 정렬
+> 알고리즘: 트리, 위상 정렬
 
 **💡 풀이 핵심(Core Logic):**
 
@@ -2939,7 +2939,7 @@
 ### 🚀 2026-05-19 | Lv3 [등대](https://school.programmers.co.kr/learn/courses/30/lessons/133500)
 
 > 플랫폼: 프로그래머스 <br>
-> 알고리즘: Tree, 트리에서의 DP, BFS, DFS
+> 알고리즘: 트리, 트리 DP, BFS, DFS
 
 **💡 풀이 핵심(Core Logic):**
 *  **관리해야하는 요소 찾기:**
@@ -2952,7 +2952,7 @@
 ### 🚀 2026-05-18 | Lv3 [코딩 테스트 공부](https://school.programmers.co.kr/learn/courses/30/lessons/118668)
 
 > 플랫폼: 프로그래머스 <br>
-> 알고리즘: DP(동적 계획법), 다익스트라
+> 알고리즘: DP, 데이크스트라
 
 **💡 풀이 핵심(Core Logic):**
 *  **문제의 핵심 파악하기:** 
@@ -2984,7 +2984,7 @@
 ### 🚀 2026-05-15 | Lv4 [행렬과 연산](https://school.programmers.co.kr/learn/courses/30/lessons/118670)
 
 > 플랫폼: 프로그래머스 <br>
-> 알고리즘: Deque
+> 알고리즘: 덱
 
 * **🔧 트러블 슈팅:**
 
@@ -3001,7 +3001,7 @@
 ### 🚀 2026-05-14 | Lv3 [가장 긴 팰린드롬](https://school.programmers.co.kr/learn/courses/30/lessons/12904)
 
 > 플랫폼: 프로그래머스 <br>
-> 알고리즘: DP(동적 계획법)
+> 알고리즘: DP
 
 ** 💡 풀이 핵심 (Core Logic)**
 
@@ -3029,7 +3029,7 @@
 ### 🚀 2026-05-13 | D6 [인수의 생일 파티](https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AV4xuqCqBeUDFAUx)
 
 > 플랫폼: SWEA <br>
-> 알고리즘: Dijkstra, SPFA
+> 알고리즘: 데이크스트라, SPFA
 
 **💡 핵심 인사이트:**
 
@@ -3045,7 +3045,7 @@
 ### 🚀 2026-05-12 | Lv3 [풍선 터트리기](https://school.programmers.co.kr/learn/courses/30/lessons/68646)
 
 > 플랫폼: 프로그래머스 <br>
-> 알고리즘: Stack
+> 알고리즘: 스택
 
 **💡 핵심 인사이트:**
 
@@ -3090,7 +3090,7 @@
 ### 🚀 2026-05-09 | D4 [서로소 집합](https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AWBJKA6qr2oDFAWr)
 
 > 플랫폼: SWEA <br>
-> 알고리즘: 분리 집합, Union-Find
+> 알고리즘: 분리 집합
 
 **💡 핵심 인사이트:**
 
@@ -3140,7 +3140,7 @@
 ### 🚀 2026-05-06 | Lv3 [표현 가능한 이진 트리](https://school.programmers.co.kr/learn/courses/30/lessons/150367?language=cpp#)
 
 > 플랫폼: 프로그래머스 <br>
-> 알고리즘: 분할 정복, 비트 마스킹
+> 알고리즘: 분할 정복, 비트마스킹
 
 **🔧 트러블 슈팅:**
 * **트리의 크기(비트 수) 산정 오류:** 초기에 변수의 비트 크기를 1, 2, 3, 4... 씩 선형적으로 탐색하려 했으나, 포화 이진 트리가 형성되지 않는 경우가 발생함. 비트 사이즈를 $2^n$-1 규격에 맞추어 트리의 중앙을 보장하도록 사이즈 산출 로직을 교정함
@@ -3153,7 +3153,7 @@
 ### 🚀 2026-05-05 | D6 [영준이의 무게측정](https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AV5LeQJqDpwDFAXc) (1849)
 
 > 플랫폼: SWEA <br>
-> 알고리즘: Union-Find, 가중치 분리 집합 (Weighted DSU)
+> 알고리즘: 분리 집합, 가중치 분리 집합
 
 **🔧 트러블 슈팅:**
 * **경로 압축 시점의 논리적 오류:** Weighted Union-Find에서 가중치를 갱신하는 타이밍이 중요함. Root를 우선 탐색한 후 스택을 활용해 역으로 내려오면서(Top-Down)으로 갱신해야 정확하게 가중치를 갱신할 수 있음
@@ -3179,7 +3179,7 @@
 ### 🚀 2026-05-02 | Easy [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/description/)
 
 > 플랫폼: LeetCode <br>
-> 알고리즘: 병합 정렬, 연결리스트, 두 포인터
+> 알고리즘: 병합 정렬, 연결 리스트, 두 포인터
 
 **🔧 트러블 슈팅:**
 *   **객체 참조 오류 및 데이터 유실 방지**: `cur->next = list1->next`와 같이 다음 노드를 직접 연결하던 실수를 교정하여, 현재 비교 중인 노드 자체가 결과 리스트에서 누락되지 않도록 **포인터 할당 범위를 정확히 타겟팅**함.
@@ -3193,7 +3193,7 @@
 ### 🚀 2026-05-01 | Lv3 [경주로 건설](https://school.programmers.co.kr/learn/courses/30/lessons/67259) 
 
 > 플랫폼: 프로그래머스 <br>
-> 알고리즘: 다익스트라, 0-1 BFS 응용
+> 알고리즘: 데이크스트라, 0-1 BFS 응용
 
 **💡 핵심 인사이트:**
 *   **가중치 특성을 활용한 자료구조 최적화**: 가중치가 두 종류(100, 600)로 제한적인 데이터 도메인의 특성을 파악하여, 무거운 `PriorityQueue` 대신 `Deque`를 도입해 정렬 오버헤드를 완벽히 제거함.

@@ -1,7 +1,7 @@
 ### LeetCode 207 [Course Schedule](https://leetcode.com/problems/course-schedule/description/) (Java)
 
 > **날짜:** 2026년 7월 3일 <br>
-> **알고리즘:** 그래프 이론, 위상 정렬<br>
+> **알고리즘:** 그래프, 위상 정렬<br>
 > **언어:**  Java <br>
 > **핵심 키워드:** DFS, 위상 정렬
 

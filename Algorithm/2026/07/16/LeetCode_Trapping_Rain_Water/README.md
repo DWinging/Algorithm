@@ -1,7 +1,7 @@
 ### LeetCode 42 [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/description/) (c++)
 
 > **날짜:** 2026년 7월 16일 <br>
-> **알고리즘:** 자료구조, 스택<br>
+> **알고리즘:** 자료 구조, 스택<br>
 > **언어:**  c++ <br>
 > **핵심 키워드:** 스택
 

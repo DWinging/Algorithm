@@ -1,9 +1,9 @@
 ### SWEA 1795 [인수의 생일 파티](https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AV4xuqCqBeUDFAUx) (Java)
 
 > **날짜:** 2026년 5월 12일 <br>
-> **알고리즘:** 다익스트라(Dijkstra), SPFA(Shortest Path Faster Algorithm) <br>
+> **알고리즘:** 데이크스트라, SPFA <br>
 > **언어:**  Java <br>
-> **핵심 키워드:** 다익스트라, 역방향 간선, 객체지향 모듈화, SPFA
+> **핵심 키워드:** 데이크스트라, 역방향 간선, 객체지향 모듈화, SPFA
 
 ## 📌 문제 개요
 

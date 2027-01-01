@@ -1,7 +1,7 @@
 ### SWEA 10037 [트리 복구](https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AXJZ-XXKCb0DFAU3) (Java)
 
 > **날짜:** 2026년 5월 20일 <br>
-> **알고리즘:** Tree, 위상 정렬<br>
+> **알고리즘:** 트리, 위상 정렬<br>
 > **언어:**  Java <br>
 > **핵심 키워드:** 위상 정렬
 

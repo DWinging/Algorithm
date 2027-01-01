@@ -1,7 +1,7 @@
 ### LeetCode 2406 [Divide Intervals Into Minimum Number of Groups](https://leetcode.com/problems/divide-intervals-into-minimum-number-of-groups/description/) (Java)
 
 > **날짜:** 2026년 7월 29일 <br>
-> **알고리즘:** 우선순위 큐, 누적합, 차분 배열 트릭 <br>
+> **알고리즘:** 우선순위 큐, 누적 합, 차분 배열 트릭 <br>
 > **언어:**  Java <br>
 > **핵심 키워드:** 작업 스케줄링, 차분 배열 트릭
 

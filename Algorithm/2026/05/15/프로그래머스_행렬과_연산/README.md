@@ -1,9 +1,9 @@
 ### 프로그래머스 Lv4 [행렬과 연산](https://school.programmers.co.kr/learn/courses/30/lessons/118670) (Java)
 
 > **날짜:** 2026년 5월 15일 <br>
-> **알고리즘:** 자료구조, Deque <br>
+> **알고리즘:** 자료 구조, 덱 <br>
 > **언어:**  Java <br>
-> **핵심 키워드:** Deque
+> **핵심 키워드:** 덱
 
 ## 📌 문제 개요
 

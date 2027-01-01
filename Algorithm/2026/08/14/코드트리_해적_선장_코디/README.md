@@ -1,7 +1,7 @@
 ### 코드트리 - [해적 선장 코디](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/pirate-captain-coddy/description) (Java)
 
 > **날짜:** 2026년 8월 14일 <br>
-> **알고리즘:** 시뮬레이션, 자료구조, 우선순위 큐<br>
+> **알고리즘:** 시뮬레이션, 자료 구조, 우선순위 큐<br>
 > **언어:**  Java <br>
 > **핵심 키워드:** 우선순위 큐, 지연 삭제
 

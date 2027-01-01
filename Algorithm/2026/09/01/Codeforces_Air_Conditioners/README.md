@@ -1,9 +1,9 @@
 ### Codeforces 1547E [Air Conditioner](https://codeforces.com/problemset/problem/1547/E) (Java)
 
 > **날짜:** 2026년 9월 1일 <br>
-> **알고리즘:** 다익스트라, DP<br>
+> **알고리즘:** 데이크스트라, DP<br>
 > **언어:**  Java <br>
-> **핵심 키워드:** 다익스트라, DP
+> **핵심 키워드:** 데이크스트라, DP
 
 ## 📌 문제 개요
 

@@ -1,9 +1,9 @@
 ### SWEA 19118 [언덕길](https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AYxCewMqiqwDFASu) (Java)
 
 > **날짜:** 2026년 6월 1일 <br>
-> **알고리즘:** LIS, 이분 탐색, DP<br>
+> **알고리즘:** 가장 긴 증가하는 부분 수열 문제, 이분 탐색, DP<br>
 > **언어:**  Java <br>
-> **핵심 키워드:** LIS, 이분 탐색, DP
+> **핵심 키워드:** 가장 긴 증가하는 부분 수열 문제, 이분 탐색, DP
 
 ## 📌 문제 개요
 

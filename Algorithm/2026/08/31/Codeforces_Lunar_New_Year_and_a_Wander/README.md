@@ -1,9 +1,9 @@
 ### Codeforces 1106D [Lunar New Year and a Wander](https://codeforces.com/problemset/problem/1106/D) (Java)
 
 > **날짜:** 2026년 8월 31일 <br>
-> **알고리즘:** 그래프 탐색, 자료구조 <br>
+> **알고리즘:** 그래프 탐색, 자료 구조 <br>
 > **언어:**  Java <br>
-> **핵심 키워드:** 그래프 탐색, 자료구조
+> **핵심 키워드:** 그래프 탐색, 자료 구조
 
 ## 📌 문제 개요
 

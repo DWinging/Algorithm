@@ -1,9 +1,9 @@
 ### LeetCode 1353 [Maximum Number of Events That Can Be Attended](https://leetcode.com/problems/maximum-number-of-events-that-can-be-attended/description/) (Java)
 
 > **날짜:** 2026년 8월 8일 <br>
-> **알고리즘:** Union-Find<br>
+> **알고리즘:** 분리 집합<br>
 > **언어:**  Java <br>
-> **핵심 키워드:** Union-Find, 우선순위 큐, 상태 관리
+> **핵심 키워드:** 분리 집합, 우선순위 큐, 상태 관리
 
 ## 📌 문제 개요
 

@@ -114,7 +114,7 @@ res < 0
 ---
 
 ### 📂 소스 코드
-*   [Solution.java](./Solutiion.java)
+*   [Solution.java](./Solution.java)
  
 ---
 

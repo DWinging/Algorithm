@@ -1,9 +1,9 @@
 ### Codeforces 1400 [Epic Transformation](https://codeforces.com/problemset/problem/1506/D) (Java)
 
 > **날짜:** 2026년 09월 24일 <br>
-> **알고리즘:** 자료구조, 그리디 <br>
+> **알고리즘:** 자료 구조, 그리디 <br>
 > **언어:** Java <br>
-> **핵심 키워드:** 빈도 수, 우선 순위 큐, 그리디
+> **핵심 키워드:** 빈도 수, 우선순위 큐, 그리디
 
 ## 📌 문제 개요
 

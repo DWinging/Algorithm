@@ -1,9 +1,9 @@
 ### LeetCode 128 [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/description/) (Java)
 
 > **날짜:** 2026년 7월 6일 <br>
-> **알고리즘:** 자료구조, Union-Find<br>
+> **알고리즘:** 자료 구조, 분리 집합<br>
 > **언어:**  Java <br>
-> **핵심 키워드:** 자료구조 
+> **핵심 키워드:** 자료 구조
 
 
 ## 📌 문제 개요

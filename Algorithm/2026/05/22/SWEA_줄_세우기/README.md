@@ -1,7 +1,7 @@
 ### SWEA 7991 [줄 세우기](https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AWvQdg1KU3QDFASy) (c++, Java)
 
 > **날짜:** 2026년 5월 22일 <br>
-> **알고리즘:** 그리디, 정렬, 비둘기 집의 원리<br>
+> **알고리즘:** 그리디, 정렬, 비둘기집 원리<br>
 > **언어:**  c++, Java <br>
 > **핵심 키워드:** 그리디, 정렬, 사전 순서
 

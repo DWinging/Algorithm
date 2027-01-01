@@ -1,9 +1,9 @@
 ### LeetCode 787 [Cheapest Flights Within K Stops](https://leetcode.com/problems/cheapest-flights-within-k-stops/description/) (Java)
 
 > **날짜:** 2026년 8월 16일 <br>
-> **알고리즘:** 다익스트라 <br>
+> **알고리즘:** 데이크스트라 <br>
 > **언어:**  Java <br>
-> **핵심 키워드:** 다익스트라
+> **핵심 키워드:** 데이크스트라
 
 ## 📌 문제 개요
 

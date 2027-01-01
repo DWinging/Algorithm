@@ -1,7 +1,7 @@
 ### BaekJoon Platinum Ⅳ [2367 파티](https://www.acmicpc.net/problem/2367) (Java)
 
 > **날짜:** 2026년 12월 28일 <br>
-> **알고리즘:** 그래프, Flows <br>
+> **알고리즘:** 그래프, 유량 <br>
 > **언어:** Java <br>
 > **핵심 키워드:** 네트워크 플로우, 그래프 정의
 

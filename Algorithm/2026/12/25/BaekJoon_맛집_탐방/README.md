@@ -1,9 +1,9 @@
 ### BaekJoon Platinum Ⅲ [맛집 탐방](https://www.acmicpc.net/problem/20560) (Java)
 
 > **날짜:** 2026년 12월 25일 <br>
-> **알고리즘:** SCC, DAG, 그래프, DP <br>
+> **알고리즘:** 강한 연결 요소, 방향 비순환 그래프, 그래프, DP <br>
 > **언어:** Java <br>
-> **핵심 키워드:** SCC, DAG, DP
+> **핵심 키워드:** 강한 연결 요소, 방향 비순환 그래프, DP
 
 ## 📌 문제 개요
 

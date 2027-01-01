@@ -1,7 +1,7 @@
 ### SWEA 9325 [백화점](https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AW-hfS2qgA0DFAVg) (Java)
 
 > **날짜:** 2026년 5월 31일 <br>
-> **알고리즘:** 자료구조, 덱, 두 포인터, 누적 합<br>
+> **알고리즘:** 자료 구조, 덱, 두 포인터, 누적 합<br>
 > **언어:**  Java <br>
 > **핵심 키워드:** 덱, Lazy Delete, 두 포인터, 누적 합
 

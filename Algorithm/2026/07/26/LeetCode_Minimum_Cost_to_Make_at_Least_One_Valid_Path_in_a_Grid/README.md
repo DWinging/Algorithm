@@ -1,9 +1,9 @@
 ### LeetCode 1368 [Minimum Cost to Make at Least One Valid Path in a Grid](https://leetcode.com/problems/minimum-cost-to-make-at-least-one-valid-path-in-a-grid/description/) (Java)
 
 > **날짜:** 2026년 7월 26일 <br>
-> **알고리즘:** 그래프 탐색, 0-1 BFS, 다익스트라<br>
+> **알고리즘:** 그래프 탐색, 0-1 BFS, 데이크스트라<br>
 > **언어:**  Java <br>
-> **핵심 키워드:** 0-1BFS
+> **핵심 키워드:** 0-1 BFS
 
 ## 📌 문제 개요
 

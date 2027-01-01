@@ -1,9 +1,9 @@
 ### Codeforces 1526C2 [Potions (Hard Version)](https://codeforces.com/problemset/problem/1526/C2) (Java)
 
 > **날짜:** 2026년 9월 8일 <br>
-> **알고리즘:** 자료구조, 그리디 <br>
+> **알고리즘:** 자료 구조, 그리디 <br>
 > **언어:**  Java <br>
-> **핵심 키워드:** 자료구조, 그리디
+> **핵심 키워드:** 자료 구조, 그리디
 
 ## 📌 문제 개요
 

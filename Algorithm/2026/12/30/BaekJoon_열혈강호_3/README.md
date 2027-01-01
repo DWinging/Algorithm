@@ -1,7 +1,7 @@
 ### BaekJoon Platinum Ⅲ [11377 열혈강호 3](https://www.acmicpc.net/problem/11377) (Java)
 
 > **날짜:** 2026년 12월 30일 <br>
-> **알고리즘:** 그래프, Flows <br>
+> **알고리즘:** 그래프, 유량 <br>
 > **언어:** Java <br>
 > **핵심 키워드:** 최대 유량, 이분 매칭
 

@@ -1,7 +1,7 @@
 ### 프로그래머스 Lv3 [보행자 천국](https://school.programmers.co.kr/learn/courses/30/lessons/1832) (Java)
 
 > **날짜:** 2026년 5월 26일 <br>
-> **알고리즘:** DP(동적 계획법) <br>
+> **알고리즘:** DP <br>
 > **언어:**  Java <br>
 > **핵심 키워드:** DP, 수학
 

@@ -1,9 +1,9 @@
 ### 프로그래머스 Lv3 [GPS](https://school.programmers.co.kr/learn/courses/30/lessons/1837/) (Java)
 
 > **날짜:** 2026년 8월 4일 <br>
-> **알고리즘:** 다익스트라, 0-1 BFS<br>
+> **알고리즘:** 데이크스트라, 0-1 BFS<br>
 > **언어:**  Java <br>
-> **핵심 키워드:** 다익스트라, 0-1 BFS
+> **핵심 키워드:** 데이크스트라, 0-1 BFS
 
 ## 📌 문제 개요
 

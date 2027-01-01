@@ -1,7 +1,7 @@
 ### Codeforces 1600 [Fox And Names](https://codeforces.com/problemset/problem/510/C) (Java)
 
 > **날짜:** 2026년 09월 28일 <br>
-> **알고리즘:** 문자열, 그래프 이론, 위상 정렬 <br>
+> **알고리즘:** 문자열, 그래프, 위상 정렬 <br>
 > **언어:** Java <br>
 > **핵심 키워드:** 위상 정렬, 사전순 정렬
 

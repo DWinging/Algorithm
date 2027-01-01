@@ -1,9 +1,9 @@
 ### Codeforces 2037D [Sharky Surfing](https://codeforces.com/problemset/problem/2037/D) (Java)
 
 > **날짜:** 2026년 9월 13일 <br>
-> **알고리즘:** 그리디, 두 포인터, 자료구조<br>
+> **알고리즘:** 그리디, 두 포인터, 자료 구조<br>
 > **언어:**  Java <br>
-> **핵심 키워드:** 그리디, 두 포인터, 자료구조
+> **핵심 키워드:** 그리디, 두 포인터, 자료 구조
 
 ## 📌 문제 개요
 

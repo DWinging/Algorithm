@@ -1,9 +1,9 @@
 ### Codeforces 1600 [793B - Igor and his way to work](https://codeforces.com/problemset/problem/793/B) (Java)
 
 > **날짜:** 2026년 10월 16일 <br>
-> **알고리즘:** BFS, 최단거리, 그래프 탐색 <br>
+> **알고리즘:** BFS, 최단 경로, 그래프 탐색 <br>
 > **언어:** Java <br>
-> **핵심 키워드:** 0-1BFS
+> **핵심 키워드:** 0-1 BFS
 
 ## 📌 문제 개요
 

@@ -1,7 +1,7 @@
 ### LeetCode 2920 [Maximum Points After Collecting Coins From All Nodes](https://leetcode.com/problems/maximum-points-after-collecting-coins-from-all-nodes/description/) (Java)
 
 > **날짜:** 2026년 6월 30일 <br>
-> **알고리즘:** 트리, DFS, 연결리스트, DP<br>
+> **알고리즘:** 트리, DFS, 연결 리스트, DP<br>
 > **언어:**  Java <br>
 > **핵심 키워드:** 트리, DFS, DP
 

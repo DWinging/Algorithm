@@ -1,9 +1,9 @@
 ### 프로그래머스 Lv3 [등대](https://school.programmers.co.kr/learn/courses/30/lessons/133500) (Java)
 
 > **날짜:** 2026년 5월 19일 <br>
-> **알고리즘:** Tree, 트리에서의 DP, BFS, DFS<br>
+> **알고리즘:** 트리, 트리 DP, BFS, DFS<br>
 > **언어:**  Java <br>
-> **핵심 키워드:** 트리에서의 DP
+> **핵심 키워드:** 트리 DP
 
 ## 📌 문제 개요
 

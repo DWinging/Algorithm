@@ -39,7 +39,7 @@
       <td align="center" nowrap="nowrap">11377</td>
       <td align="center" nowrap="nowrap">BaekJoon</td>
       <td><a href="https://www.acmicpc.net/problem/11377">Platinum Ⅲ</a> 열혈강호 3</td>
-      <td>그래프, Flows</td>
+      <td>그래프, 유량</td>
       <td>최대 유량, 이분 매칭</td>
       <td align="center"><a href="../Algorithm/2026/12/30/BaekJoon_열혈강호_3/">github</a></td>
       <td align="center">-</td>
@@ -49,7 +49,7 @@
       <td align="center" nowrap="nowrap">2316</td>
       <td align="center" nowrap="nowrap">BaekJoon</td>
       <td><a href="https://www.acmicpc.net/problem/2316">Platinum Ⅲ</a> 도시 왕복하기 2</td>
-      <td>그래프, Flows</td>
+      <td>그래프, 유량</td>
       <td>최대 유량</td>
       <td align="center"><a href="../Algorithm/2026/12/29/BaekJoon_도시_왕복하기_2/">github</a></td>
       <td align="center">-</td>
@@ -59,7 +59,7 @@
       <td align="center" nowrap="nowrap">2367</td>
       <td align="center" nowrap="nowrap">BaekJoon</td>
       <td><a href="https://www.acmicpc.net/problem/2367">Platinum Ⅳ</a> 파티</td>
-      <td>그래프, Flows</td>
+      <td>그래프, 유량</td>
       <td>네트워크 플로우, 그래프 정의</td>
       <td align="center"><a href="../Algorithm/2026/12/28/BaekJoon_파티/">github</a></td>
       <td align="center">-</td>
@@ -69,7 +69,7 @@
       <td align="center" nowrap="nowrap">17412</td>
       <td align="center" nowrap="nowrap">BaekJoon</td>
       <td><a href="https://www.acmicpc.net/problem/17412">Platinum Ⅳ</a> 도시 왕복하기 1</td>
-      <td>그래프, Flows</td>
+      <td>그래프, 유량</td>
       <td>최대 유량</td>
       <td align="center"><a href="../Algorithm/2026/12/27/BaekJoon_도시_왕복하기_1/">github</a></td>
       <td align="center">-</td>
@@ -79,8 +79,8 @@
       <td align="center" nowrap="nowrap">22961</td>
       <td align="center" nowrap="nowrap">BaekJoon</td>
       <td><a href="https://www.acmicpc.net/problem/22961">Platinum Ⅲ</a> 여행사 운영하기</td>
-      <td>그래프, SCC, DAG, DP</td>
-      <td>그래프, SCC, DAG, DP, 인접 행렬</td>
+      <td>그래프, 강한 연결 요소, 방향 비순환 그래프, DP</td>
+      <td>그래프, 강한 연결 요소, 방향 비순환 그래프, DP, 인접 행렬</td>
       <td align="center"><a href="../Algorithm/2026/12/26/BaekJoon_여행사_운영하기/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -89,8 +89,8 @@
       <td align="center" nowrap="nowrap">20560</td>
       <td align="center" nowrap="nowrap">BaekJoon</td>
       <td><a href="https://www.acmicpc.net/problem/20560">Platinum Ⅲ</a> 맛집 탐방</td>
-      <td>SCC, DAG, 그래프, DP</td>
-      <td>SCC, DAG, DP</td>
+      <td>강한 연결 요소, 방향 비순환 그래프, 그래프, DP</td>
+      <td>강한 연결 요소, 방향 비순환 그래프, DP</td>
       <td align="center"><a href="../Algorithm/2026/12/25/BaekJoon_맛집_탐방/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -99,8 +99,8 @@
       <td align="center" nowrap="nowrap">4013</td>
       <td align="center" nowrap="nowrap">BaekJoon</td>
       <td><a href="https://www.acmicpc.net/problem/4013">Platinum Ⅱ</a> ATM</td>
-      <td>SCC, DP, DAG, 위상 정렬, 그래프</td>
-      <td>SCC, DP, DAG, 위상 정렬</td>
+      <td>강한 연결 요소, DP, 방향 비순환 그래프, 위상 정렬, 그래프</td>
+      <td>강한 연결 요소, DP, 방향 비순환 그래프, 위상 정렬</td>
       <td align="center"><a href="../Algorithm/2026/12/24/BaekJoon_ATM/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -109,8 +109,8 @@
       <td align="center" nowrap="nowrap">21481</td>
       <td align="center" nowrap="nowrap">BaekJoon</td>
       <td><a href="https://www.acmicpc.net/problem/21481">Platinum Ⅱ</a> Раскраска в три цвета</td>
-      <td>SCC, 그래프, 2-SAT</td>
-      <td>SCC, 2-SAT</td>
+      <td>강한 연결 요소, 그래프, 2-sat</td>
+      <td>강한 연결 요소, 2-sat</td>
       <td align="center"><a href="../Algorithm/2026/12/23/BaekJoon_Раскраска_в_три_цвета/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -119,8 +119,8 @@
       <td align="center" nowrap="nowrap">4230</td>
       <td align="center" nowrap="nowrap">BaekJoon</td>
       <td><a href="https://www.acmicpc.net/problem/4230">Platinum Ⅱ</a> 사랑과 전쟁</td>
-      <td>SCC, 그래프, 2-SAT</td>
-      <td>SCC, 2-SAT</td>
+      <td>강한 연결 요소, 그래프, 2-sat</td>
+      <td>강한 연결 요소, 2-sat</td>
       <td align="center"><a href="../Algorithm/2026/12/22/BaekJoon_사랑과_전쟁/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -129,8 +129,8 @@
       <td align="center" nowrap="nowrap">27503</td>
       <td align="center" nowrap="nowrap">BaekJoon</td>
       <td><a href="https://www.acmicpc.net/problem/27503">Platinum Ⅲ</a> 요가 수업</td>
-      <td>SCC, 그래프, 2-SAT</td>
-      <td>SCC, 2-SAT</td>
+      <td>강한 연결 요소, 그래프, 2-sat</td>
+      <td>강한 연결 요소, 2-sat</td>
       <td align="center"><a href="../Algorithm/2026/12/21/BaekJoon_요가_수업/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -139,8 +139,8 @@
       <td align="center" nowrap="nowrap">16915</td>
       <td align="center" nowrap="nowrap">BaekJoon</td>
       <td><a href="https://www.acmicpc.net/problem/16915">Platinum Ⅳ</a> 호텔 관리</td>
-      <td>그래프, SCC, 2-SAT</td>
-      <td>SCC, 2-SAT</td>
+      <td>그래프, 강한 연결 요소, 2-sat</td>
+      <td>강한 연결 요소, 2-sat</td>
       <td align="center"><a href="../Algorithm/2026/12/20/BaekJoon_호텔_관리/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -149,8 +149,8 @@
       <td align="center" nowrap="nowrap">1217</td>
       <td align="center" nowrap="nowrap">BaekJoon</td>
       <td><a href="https://www.acmicpc.net/problem/1217">Platinum Ⅳ</a> 하우스 M.D.</td>
-      <td>그래프, SCC, 2-SAT</td>
-      <td>SCC, 2-SAT</td>
+      <td>그래프, 강한 연결 요소, 2-sat</td>
+      <td>강한 연결 요소, 2-sat</td>
       <td align="center"><a href="../Algorithm/2026/12/19/BaekJoon_하우스_M.D/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -159,8 +159,8 @@
       <td align="center" nowrap="nowrap">2207</td>
       <td align="center" nowrap="nowrap">BaekJoon</td>
       <td><a href="https://www.acmicpc.net/problem/2207">Platinum Ⅳ</a> 가위바위보</td>
-      <td>SCC, 2-SAT, 그래프</td>
-      <td>SCC, 2-SAT</td>
+      <td>강한 연결 요소, 2-sat, 그래프</td>
+      <td>강한 연결 요소, 2-sat</td>
       <td align="center"><a href="../Algorithm/2026/12/18/BaekJoon_가위바위보/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -169,8 +169,8 @@
       <td align="center" nowrap="nowrap">15783</td>
       <td align="center" nowrap="nowrap">BaekJoon</td>
       <td><a href="https://www.acmicpc.net/problem/15783">Platinum Ⅳ</a> 세진 바이러스</td>
-      <td>SCC, DAG, 그래프</td>
-      <td>SCC, DAG</td>
+      <td>강한 연결 요소, 방향 비순환 그래프, 그래프</td>
+      <td>강한 연결 요소, 방향 비순환 그래프</td>
       <td align="center"><a href="../Algorithm/2026/12/17/BaekJoon_세진_바이러스/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -179,8 +179,8 @@
       <td align="center" nowrap="nowrap">6543</td>
       <td align="center" nowrap="nowrap">BaekJoon</td>
       <td><a href="https://www.acmicpc.net/problem/6543">Platinum Ⅳ</a> 그래프의 싱크</td>
-      <td>SCC, DAG, 그래프</td>
-      <td>SCC, DAG</td>
+      <td>강한 연결 요소, 방향 비순환 그래프, 그래프</td>
+      <td>강한 연결 요소, 방향 비순환 그래프</td>
       <td align="center"><a href="../Algorithm/2026/12/16/BaekJoon_그래프의_싱크/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -189,8 +189,8 @@
       <td align="center" nowrap="nowrap">3977</td>
       <td align="center" nowrap="nowrap">BaekJoon</td>
       <td><a href="https://www.acmicpc.net/problem/3977">Platinum Ⅳ</a> 축구 전술</td>
-      <td>SCC, 그래프 탐색</td>
-      <td>SCC, DFS, 자료구조</td>
+      <td>강한 연결 요소, 그래프 탐색</td>
+      <td>강한 연결 요소, DFS, 자료 구조</td>
       <td align="center"><a href="../Algorithm/2026/12/15/BaekJoon_축구_전술/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -199,8 +199,8 @@
       <td align="center" nowrap="nowrap">4196</td>
       <td align="center" nowrap="nowrap">BaekJoon</td>
       <td><a href="https://www.acmicpc.net/problem/4196">Platinum Ⅳ</a> 도미노</td>
-      <td>그래프, SCC, 위상 정렬, DAG</td>
-      <td>그래프, SCC, DAG</td>
+      <td>그래프, 강한 연결 요소, 위상 정렬, 방향 비순환 그래프</td>
+      <td>그래프, 강한 연결 요소, 방향 비순환 그래프</td>
       <td align="center"><a href="../Algorithm/2026/12/14/BaekJoon_도미노/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -209,8 +209,8 @@
       <td align="center" nowrap="nowrap">26146</td>
       <td align="center" nowrap="nowrap">BaekJoon</td>
       <td><a href="https://www.acmicpc.net/problem/26146">Platinum Ⅴ</a> 즉흥 여행 (Easy)</td>
-      <td>SCC, 그래프 이론</td>
-      <td>SCC</td>
+      <td>강한 연결 요소, 그래프</td>
+      <td>강한 연결 요소</td>
       <td align="center"><a href="../Algorithm/2026/12/13/BaekJoon_즉흥_여행_(Easy)/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -219,8 +219,8 @@
       <td align="center" nowrap="nowrap">1506</td>
       <td align="center" nowrap="nowrap">BaekJoon</td>
       <td><a href="https://www.acmicpc.net/problem/1506">Platinum Ⅴ</a> 경찰서</td>
-      <td>그래프, SCC</td>
-      <td>SCC, 타잔</td>
+      <td>그래프, 강한 연결 요소</td>
+      <td>강한 연결 요소, 타잔</td>
       <td align="center"><a href="../Algorithm/2026/12/12/BaekJoon_경찰서/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -249,7 +249,7 @@
       <td align="center" nowrap="nowrap">10800</td>
       <td align="center" nowrap="nowrap">BaekJoon</td>
       <td><a href="https://www.acmicpc.net/problem/10800">Gold Ⅱ</a> 컬러볼</td>
-      <td>자료구조, 누적 합, 스택, 정렬, 스위핑</td>
+      <td>자료 구조, 누적 합, 스택, 정렬, 스위핑</td>
       <td>누적 합, 정렬, 스택</td>
       <td align="center"><a href="../Algorithm/2026/12/09/BaekJoon_컬러볼/">github</a></td>
       <td align="center">-</td>
@@ -269,7 +269,7 @@
       <td align="center" nowrap="nowrap">13334</td>
       <td align="center" nowrap="nowrap">BaekJoon</td>
       <td><a href="https://www.acmicpc.net/problem/13334">Gold Ⅱ</a> 철로</td>
-      <td>스위핑, 정렬, 자료구조, 우선순위 큐</td>
+      <td>스위핑, 정렬, 자료 구조, 우선순위 큐</td>
       <td>스위핑, 정렬, 우선순위 큐</td>
       <td align="center"><a href="../Algorithm/2026/12/07/BaekJoon_철로/">github</a></td>
       <td align="center">-</td>
@@ -289,8 +289,8 @@
       <td align="center" nowrap="nowrap">2982</td>
       <td align="center" nowrap="nowrap">BaekJoon</td>
       <td><a href="https://www.acmicpc.net/problem/2982">Gold Ⅱ</a> 국왕의 방문</td>
-      <td>다익스트라, 최단거리</td>
-      <td>다익스트라</td>
+      <td>데이크스트라, 최단 경로</td>
+      <td>데이크스트라</td>
       <td align="center"><a href="../Algorithm/2026/12/05/BaekJoon_국왕의_방문/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -299,8 +299,8 @@
       <td align="center" nowrap="nowrap">1803</td>
       <td align="center" nowrap="nowrap">BaekJoon</td>
       <td><a href="https://www.acmicpc.net/problem/1803">Platinum Ⅴ</a> 무술 연습</td>
-      <td>위상 정렬, DAG, 재귀</td>
-      <td>위상 정렬, DAG, 사이클 판별</td>
+      <td>위상 정렬, 방향 비순환 그래프, 재귀</td>
+      <td>위상 정렬, 방향 비순환 그래프, 사이클 판별</td>
       <td align="center"><a href="../Algorithm/2026/12/04/BaekJoon_무술_연습/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -309,8 +309,8 @@
       <td align="center" nowrap="nowrap">1412</td>
       <td align="center" nowrap="nowrap">BaekJoon</td>
       <td><a href="https://www.acmicpc.net/problem/1412">Platinum Ⅴ</a> 일방통행</td>
-      <td>위상 정렬, DAG</td>
-      <td>위상 정렬, DAG</td>
+      <td>위상 정렬, 방향 비순환 그래프</td>
+      <td>위상 정렬, 방향 비순환 그래프</td>
       <td align="center"><a href="../Algorithm/2026/12/03/BaekJoon_일방통행/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -319,8 +319,8 @@
       <td align="center" nowrap="nowrap">1884</td>
       <td align="center" nowrap="nowrap">BaekJoon</td>
       <td><a href="https://www.acmicpc.net/problem/1884">Gold Ⅰ</a> 고속도로</td>
-      <td>다익스트라, 최단거리</td>
-      <td>다익스트라</td>
+      <td>데이크스트라, 최단 경로</td>
+      <td>데이크스트라</td>
       <td align="center"><a href="../Algorithm/2026/12/02/BaekJoon_고속도로/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -329,8 +329,8 @@
       <td align="center" nowrap="nowrap">15906</td>
       <td align="center" nowrap="nowrap">BaekJoon</td>
       <td><a href="https://www.acmicpc.net/problem/15906">Gold Ⅰ</a> 변신 이동 게임</td>
-      <td>다익스트라, 최단거리</td>
-      <td>다익스트라, XOR</td>
+      <td>데이크스트라, 최단 경로</td>
+      <td>데이크스트라, XOR</td>
       <td align="center"><a href="../Algorithm/2026/12/01/BaekJoon_변신_이동_게임/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -339,8 +339,8 @@
       <td align="center" nowrap="nowrap">20926</td>
       <td align="center" nowrap="nowrap">BaekJoon</td>
       <td><a href="https://www.acmicpc.net/problem/20926">Gold Ⅱ</a> 얼음 미로</td>
-      <td>다익스트라, 최단거리</td>
-      <td>다익스트라</td>
+      <td>데이크스트라, 최단 경로</td>
+      <td>데이크스트라</td>
       <td align="center"><a href="../Algorithm/2026/11/30/BaekJoon_얼음_미로/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -349,8 +349,8 @@
       <td align="center" nowrap="nowrap">1561</td>
       <td align="center" nowrap="nowrap">BaekJoon</td>
       <td><a href="https://www.acmicpc.net/problem/1561">Gold Ⅰ</a> 놀이 공원</td>
-      <td>이분 탐색, 파라매트릭 서치</td>
-      <td>파라매트릭 서치</td>
+      <td>이분 탐색, 매개 변수 탐색</td>
+      <td>매개 변수 탐색</td>
       <td align="center"><a href="../Algorithm/2026/11/29/BaekJoon_놀이_공원/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -359,8 +359,8 @@
       <td align="center" nowrap="nowrap">15732</td>
       <td align="center" nowrap="nowrap">BaekJoon</td>
       <td><a href="https://www.acmicpc.net/problem/15732">Gold Ⅱ</a> 도토리 숨기기</td>
-      <td>이분 탐색, 파라매트릭 서치</td>
-      <td>파라매트릭 서치</td>
+      <td>이분 탐색, 매개 변수 탐색</td>
+      <td>매개 변수 탐색</td>
       <td align="center"><a href="../Algorithm/2026/11/28/BaekJoon_도토리_숨기기/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -380,7 +380,7 @@
       <td align="center" nowrap="nowrap">BaekJoon</td>
       <td><a href="https://www.acmicpc.net/problem/2613">Gold Ⅱ</a> 숫자구슬</td>
       <td>이분 탐색</td>
-      <td>이분 탐색, 파라매트릭 서치</td>
+      <td>이분 탐색, 매개 변수 탐색</td>
       <td align="center"><a href="../Algorithm/2026/11/26/BaekJoon_숫자구슬/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -389,8 +389,8 @@
       <td align="center" nowrap="nowrap">23089</td>
       <td align="center" nowrap="nowrap">BaekJoon</td>
       <td><a href="https://www.acmicpc.net/problem/23089">Platinum Ⅴ</a> 사탕나무</td>
-      <td>트리, 트리에서의 DP</td>
-      <td>트리에서의 DP, 점화식</td>
+      <td>트리, 트리 DP</td>
+      <td>트리 DP, 점화식</td>
       <td align="center"><a href="../Algorithm/2026/11/25/BaekJoon_사탕나무/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -399,8 +399,8 @@
       <td align="center" nowrap="nowrap">13016</td>
       <td align="center" nowrap="nowrap">BaekJoon</td>
       <td><a href="https://www.acmicpc.net/problem/13016">Platinum Ⅴ</a> 내 왼손에는 흑염룡이 잠들어 있다</td>
-      <td>트리, 트리에서의 DP</td>
-      <td>트리에서의 DP</td>
+      <td>트리, 트리 DP</td>
+      <td>트리 DP</td>
       <td align="center"><a href="../Algorithm/2026/11/24/BaekJoon_내_왼손에는_흑염룡이_잠들어_있다/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -409,8 +409,8 @@
       <td align="center" nowrap="nowrap">15647</td>
       <td align="center" nowrap="nowrap">BaekJoon</td>
       <td><a href="https://www.acmicpc.net/problem/15647">Platinum Ⅴ</a> 로스팅하는 엠마도 바리스타입니다</td>
-      <td>트리, 트리에서의 DP</td>
-      <td>트리에서의 DP</td>
+      <td>트리, 트리 DP</td>
+      <td>트리 DP</td>
       <td align="center"><a href="../Algorithm/2026/11/23/BaekJoon_로스팅하는_엠마도_바리스타입니다/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -419,7 +419,7 @@
       <td align="center" nowrap="nowrap">1135</td>
       <td align="center" nowrap="nowrap">BaekJoon</td>
       <td><a href="https://acmicpc.net/problem/1135">Gold Ⅱ</a> 뉴스 전하기</td>
-      <td>트리, 트리에서의 DP, 정렬, 그리디</td>
+      <td>트리, 트리 DP, 정렬, 그리디</td>
       <td>트리, 정렬, 그리디</td>
       <td align="center"><a href="../Algorithm/2026/11/22/BaekJoon_뉴스_전하기/">github</a></td>
       <td align="center">-</td>
@@ -429,8 +429,8 @@
       <td align="center" nowrap="nowrap">7812</td>
       <td align="center" nowrap="nowrap">BaekJoon</td>
       <td><a href="https://acmicpc.net/problem/7812">Platinum Ⅴ</a> 중앙 트리</td>
-      <td>트리, 트리에서의 DP</td>
-      <td>트리에서의 DP</td>
+      <td>트리, 트리 DP</td>
+      <td>트리 DP</td>
       <td align="center"><a href="../Algorithm/2026/11/21/BaekJoon_중앙_트리/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -439,8 +439,8 @@
       <td align="center" nowrap="nowrap">25307</td>
       <td align="center" nowrap="nowrap">BaekJoon</td>
       <td><a href="https://acmicpc.net/problem/25307">Gold Ⅲ</a> 시루의 백화점 구경</td>
-      <td>BFS, 그래프 탐색, 최단 거리</td>
-      <td>BFS, 최단거리</td>
+      <td>BFS, 그래프 탐색, 최단 경로</td>
+      <td>BFS, 최단 경로</td>
       <td align="center"><a href="../Algorithm/2026/11/20/BaekJoon_시루의_백화점_구경/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -471,7 +471,7 @@
       <td><a href="https://codeforces.com/problemset/problem/660/C">1600</a> Hard Process</td>
       <td>두 포인터</td>
       <td>두 포인터</td>
-      <td align="center"><a href="../Algorithm/2026/11/18/Codeforces_Hard_Process/">github</a></td>
+      <td align="center"><a href="../Algorithm/2026/11/17/Codeforces_Hard_Process/">github</a></td>
       <td align="center">-</td>
     </tr>
     <tr>
@@ -479,7 +479,7 @@
       <td align="center" nowrap="nowrap">1027D</td>
       <td align="center" nowrap="nowrap">Codeforces</td>
       <td><a href="https://codeforces.com/problemset/problem/1027/D">1700</a> Mouse Hunt</td>
-      <td>그래프 탐색, DSU</td>
+      <td>그래프 탐색, 분리 집합</td>
       <td>사이클 판별</td>
       <td align="center"><a href="../Algorithm/2026/11/16/Codeforces_Mouse_Hunt/">github</a></td>
       <td align="center">-</td>
@@ -489,7 +489,7 @@
       <td align="center" nowrap="nowrap">601A</td>
       <td align="center" nowrap="nowrap">Codeforces</td>
       <td><a href="https://codeforces.com/problemset/problem/601/A">1600</a> The Two Routes</td>
-      <td>BFS, 최단 거리</td>
+      <td>BFS, 최단 경로</td>
       <td>BFS, 문제 해석</td>
       <td align="center"><a href="../Algorithm/2026/11/15/Codeforces_The_Two_Routes/">github</a></td>
       <td align="center">-</td>
@@ -539,8 +539,8 @@
       <td align="center" nowrap="nowrap">1063B</td>
       <td align="center" nowrap="nowrap">Codeforces</td>
       <td><a href="https://codeforces.com/problemset/problem/1063/B">1800</a> Labyrinth</td>
-      <td>0-1BFS, 그래프 탐색</td>
-      <td>0-1BFS</td>
+      <td>0-1 BFS, 그래프 탐색</td>
+      <td>0-1 BFS</td>
       <td align="center"><a href="../Algorithm/2026/11/09/Codeforces_Labyrinth/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -569,8 +569,8 @@
       <td align="center" nowrap="nowrap">1365D</td>
       <td align="center" nowrap="nowrap">Codeforces</td>
       <td><a href="https://codeforces.com/problemset/problem/1365/D">1700</a> Solve The Maze</td>
-      <td>그래프 이론, 그래프 탐색, BFS</td>
-      <td>최단거리, BFS</td>
+      <td>그래프, 그래프 탐색, BFS</td>
+      <td>최단 경로, BFS</td>
       <td align="center"><a href="../Algorithm/2026/11/06/Codeforces_Solve_The_Maze/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -580,7 +580,7 @@
       <td align="center" nowrap="nowrap">Codeforces</td>
       <td><a href="https://codeforces.com/problemset/problem/1251/D">1900</a> Salary Changing</td>
       <td>그리디, 정렬, 이분 탐색</td>
-      <td>파라매트릭 서치, 그리디, 정렬</td>
+      <td>매개 변수 탐색, 그리디, 정렬</td>
       <td align="center"><a href="../Algorithm/2026/11/05/Codeforces_Salary_Changing/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -600,7 +600,7 @@
       <td align="center" nowrap="nowrap">Codeforces</td>
       <td><a href="https://codeforces.com/problemset/problem/1117/C">1900</a> Magic Ship</td>
       <td>이분 탐색, 누적 합, 수학</td>
-      <td>주기성, 파라매트릭 서치</td>
+      <td>주기성, 매개 변수 탐색</td>
       <td align="center"><a href="../Algorithm/2026/11/03/Codeforces_Magic_Ship/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -620,7 +620,7 @@
       <td align="center" nowrap="nowrap">Codeforces</td>
       <td><a href="https://codeforces.com/problemset/problem/1092/F">1900</a> Tree with Maximum Cost</td>
       <td>트리, DP</td>
-      <td>트리에서의 DP</td>
+      <td>트리 DP</td>
       <td align="center"><a href="../Algorithm/2026/11/01/Codeforces_Tree_with_Maximum_Cost/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -630,7 +630,7 @@
       <td align="center" nowrap="nowrap">Codeforces</td>
       <td><a href="https://codeforces.com/problemset/problem/1324/F">1800</a> Maximum White Subtree</td>
       <td>트리, DP</td>
-      <td>트리에서의 DP</td>
+      <td>트리 DP</td>
       <td align="center"><a href="../Algorithm/2026/10/31/Codeforces_Maximum_White_Subtree/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -640,7 +640,7 @@
       <td align="center" nowrap="nowrap">Codeforces</td>
       <td><a href="https://codeforces.com/problemset/problem/219/D">1700</a> Choosing Capital for Treeland</td>
       <td>트리, DP</td>
-      <td>트리에서의 DP</td>
+      <td>트리 DP</td>
       <td align="center"><a href="../Algorithm/2026/10/30/Codeforces_Choosing_Capital_for_Treeland/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -659,8 +659,8 @@
       <td align="center" nowrap="nowrap">1872F</td>
       <td align="center" nowrap="nowrap">Codeforces</td>
       <td><a href="https://codeforces.com/problemset/problem/1872/F">1800</a> Selling a Menagerie</td>
-      <td>정렬, DSU, 그래프</td>
-      <td>정렬, Union-Find, 위상정렬</td>
+      <td>정렬, 분리 집합, 그래프</td>
+      <td>정렬, 분리 집합, 위상정렬</td>
       <td align="center"><a href="../Algorithm/2026/10/28/Codeforces_Selling_a_Menagerie/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -669,8 +669,8 @@
       <td align="center" nowrap="nowrap">1833E</td>
       <td align="center" nowrap="nowrap">Codeforces</td>
       <td><a href="https://codeforces.com/problemset/problem/1833/E">1600</a> Round Dance</td>
-      <td>DSU</td>
-      <td>Union-Find</td>
+      <td>분리 집합</td>
+      <td>분리 집합</td>
       <td align="center"><a href="../Algorithm/2026/10/27/Codeforces_Round_Dance/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -680,7 +680,7 @@
       <td align="center" nowrap="nowrap">Codeforces</td>
       <td><a href="https://codeforces.com/problemset/problem/1689/C">1600</a> Infected Tree</td>
       <td>트리, DP</td>
-      <td>트리에서의 DP</td>
+      <td>트리 DP</td>
       <td align="center"><a href="../Algorithm/2026/10/26/Codeforces_Infected_Tree/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -719,8 +719,8 @@
       <td align="center" nowrap="nowrap">609E</td>
       <td align="center" nowrap="nowrap">Codeforces</td>
       <td><a href="https://codeforces.com/problemset/problem/609/E">2100</a> Minimum spanning tree for each edge</td>
-      <td>DSU, MST, LCA, BFS, 트리, 자료구조</td>
-      <td>Union-Find, 크루스칼, 트리, LCA, 이진 리프팅</td>
+      <td>분리 집합, 최소 스패닝 트리, 최소 공통 조상, BFS, 트리, 자료 구조</td>
+      <td>분리 집합, 크루스칼, 트리, 최소 공통 조상, 이진 리프팅</td>
       <td align="center"><a href="../Algorithm/2026/10/22/Codeforces_Minimum_spanning_tree_for_each_edge/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -729,8 +729,8 @@
       <td align="center" nowrap="nowrap">1304E</td>
       <td align="center" nowrap="nowrap">Codeforces</td>
       <td><a href="https://codeforces.com/problemset/problem/1304/E">2000</a> 1-Trees and Queries</td>
-      <td>트리, LCA</td>
-      <td>트리, LCA, 홀짝 판정</td>
+      <td>트리, 최소 공통 조상</td>
+      <td>트리, 최소 공통 조상, 홀짝 판정</td>
       <td align="center"><a href="../Algorithm/2026/10/21/Codeforces_1-Trees_and_Queries/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -749,8 +749,8 @@
       <td align="center" nowrap="nowrap">191C</td>
       <td align="center" nowrap="nowrap">Codeforces</td>
       <td><a href="https://codeforces.com/problemset/problem/191/C">1900</a> Fools and Roads</td>
-      <td>트리, LCA, BFS, 자료구조</td>
-      <td>트리, LCA, BFS, 이진리프팅, 후위순회, 차분 배열 트릭</td>
+      <td>트리, 최소 공통 조상, BFS, 자료 구조</td>
+      <td>트리, 최소 공통 조상, BFS, 이진리프팅, 후위순회, 차분 배열 트릭</td>
       <td align="center"><a href="../Algorithm/2026/10/19/Codeforces_Fools_and_Roads/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -779,8 +779,8 @@
       <td align="center" nowrap="nowrap">793B</td>
       <td align="center" nowrap="nowrap">Codeforces</td>
       <td><a href="https://codeforces.com/problemset/problem/793/B">1600</a> Igor and his way to work</td>
-      <td>BFS, 최단거리, 그래프 탐색</td>
-      <td>0-1BFS</td>
+      <td>BFS, 최단 경로, 그래프 탐색</td>
+      <td>0-1 BFS</td>
       <td align="center"><a href="../Algorithm/2026/10/16/Codeforces_Igor_and_his_way_to_work/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -799,8 +799,8 @@
       <td align="center" nowrap="nowrap">1609D</td>
       <td align="center" nowrap="nowrap">Codeforces</td>
       <td><a href="https://codeforces.com/problemset/problem/1609/D">1600</a> Social Network</td>
-      <td>정렬, 자료구조, 분리 집합, 그리디</td>
-      <td>정렬, DSU, Union-Find, 그리디</td>
+      <td>정렬, 자료 구조, 분리 집합, 그리디</td>
+      <td>정렬, 분리 집합, 그리디</td>
       <td align="center"><a href="../Algorithm/2026/10/14/Codeforces_Social_Network/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -850,7 +850,7 @@
       <td align="center" nowrap="nowrap">Codeforces</td>
       <td><a href="https://codeforces.com/problemset/problem/1907/D">1400</a> Jumping Through Segments</td>
       <td>이분 탐색</td>
-      <td>파라매트릭 서치</td>
+      <td>매개 변수 탐색</td>
       <td align="center"><a href="../Algorithm/2026/10/09/Codeforces_Jumping_Through_Segments/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -880,7 +880,7 @@
       <td align="center" nowrap="nowrap">Codeforces</td>
       <td><a href="https://codeforces.com/problemset/problem/771/A">1500</a> Bear and Friendship Condition</td>
       <td>분리 집합</td>
-      <td>Union-Find, DSU, 수학</td>
+      <td>분리 집합, 수학</td>
       <td align="center"><a href="../Algorithm/2026/10/05/Codeforces_Bear_and_Friendship_Condition/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -889,8 +889,8 @@
       <td align="center" nowrap="nowrap">2060E</td>
       <td align="center" nowrap="nowrap">Codeforces</td>
       <td><a href="https://codeforces.com/problemset/problem/2060/E">1500</a> Graph Composition</td>
-      <td>분리 집합, 그리디, 그래프 이론</td>
-      <td>Union-Find, DSU, 그리디</td>
+      <td>분리 집합, 그리디, 그래프</td>
+      <td>분리 집합, 그리디</td>
       <td align="center"><a href="../Algorithm/2026/10/04/Codeforces_Graph_Composition/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -899,7 +899,7 @@
       <td align="center" nowrap="nowrap">1490F</td>
       <td align="center" nowrap="nowrap">Codeforces</td>
       <td><a href="https://codeforces.com/problemset/problem/1490/F">1500</a> Equalize the Array</td>
-      <td>정렬, 자료구조, 수학, 그리디</td>
+      <td>정렬, 자료 구조, 수학, 그리디</td>
       <td>정렬, 카운팅, 수학, 그리디</td>
       <td align="center"><a href="../Algorithm/2026/10/03/Codeforces_Equalize_the_Array/">github</a></td>
       <td align="center">-</td>
@@ -920,7 +920,7 @@
       <td align="center" nowrap="nowrap">Codeforces</td>
       <td><a href="https://codeforces.com/problemset/problem/812/C">1500</a> Sagheer and Nubian Market</td>
       <td>이분 탐색, 정렬</td>
-      <td>파라매트릭 서치, 정렬</td>
+      <td>매개 변수 탐색, 정렬</td>
       <td align="center"><a href="../Algorithm/2026/10/01/Codeforces_Sagheer_and_Nubian_Market/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -939,8 +939,8 @@
       <td align="center" nowrap="nowrap">977E</td>
       <td align="center" nowrap="nowrap">Codeforces</td>
       <td><a href="https://codeforces.com/problemset/problem/977/E">1500</a> Cyclic Components</td>
-      <td>BFS, DFS, 그래프 이론, DSU</td>
-      <td>BFS, DFS, DSU, 사이클 판별</td>
+      <td>BFS, DFS, 그래프, 분리 집합</td>
+      <td>BFS, DFS, 분리 집합, 사이클 판별</td>
       <td align="center"><a href="../Algorithm/2026/09/29/Codeforces_Cyclic_Components/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -949,7 +949,7 @@
       <td align="center" nowrap="nowrap">510C</td>
       <td align="center" nowrap="nowrap">Codeforces</td>
       <td><a href="https://codeforces.com/problemset/problem/510/C">1600</a> Fox And Names</td>
-      <td>문자열, 그래프 이론, 위상 정렬</td>
+      <td>문자열, 그래프, 위상 정렬</td>
       <td>위상 정렬, 사전순 정렬</td>
       <td align="center"><a href="../Algorithm/2026/09/28/Codeforces_Fox_And_Names/">github</a></td>
       <td align="center">-</td>
@@ -989,8 +989,8 @@
       <td align="center" nowrap="nowrap">1506D</td>
       <td align="center" nowrap="nowrap">Codeforces</td>
       <td><a href="https://codeforces.com/problemset/problem/1506/D">1400</a> Epic Transformation</td>
-      <td>자료구조, 그리디</td>
-      <td>빈도 수, 우선 순위 큐, 그리디</td>
+      <td>자료 구조, 그리디</td>
+      <td>빈도 수, 우선순위 큐, 그리디</td>
       <td align="center"><a href="../Algorithm/2026/09/24/Codeforces_Epic_Transformation/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -1010,7 +1010,7 @@
       <td align="center" nowrap="nowrap">Codeforces</td>
       <td><a href="https://codeforces.com/problemset/problem/670/D2">1500</a> Magic Powder - 2</td>
       <td>이분 탐색</td>
-      <td>파라매트릭 서치</td>
+      <td>매개 변수 탐색</td>
       <td align="center"><a href="../Algorithm/2026/09/22/Codeforces_Magic_Powder_-_2/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -1020,7 +1020,7 @@
       <td align="center" nowrap="nowrap">Codeforces</td>
       <td><a href="https://codeforces.com/problemset/problem/1167/C">1400</a> News Distribution</td>
       <td>분리 집합</td>
-      <td>Union-Find</td>
+      <td>분리 집합</td>
       <td align="center"><a href="../Algorithm/2026/09/21/Codeforces_News_Distribution/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -1051,7 +1051,7 @@
       <td><a href="https://codeforces.com/problemset/problem/982/C">1500</a> Cut 'em all!</td>
       <td>트리, DFS, 그리디</td>
       <td>트리, DFS, 그리디</td>
-      <td align="center"><a href="../Algorithm/2026/09/18/Codeforces_Cut_&#x27;em_all!/">github</a></td>
+      <td align="center"><a href="../Algorithm/2026/09/18/Codeforces_Cut_%27em_all!/">github</a></td>
       <td align="center">-</td>
     </tr>
     <tr>
@@ -1060,7 +1060,7 @@
       <td align="center" nowrap="nowrap">Codeforces</td>
       <td><a href="https://codeforces.com/problemset/problem/1201/C">1400</a> Maximum Median</td>
       <td>이분 탐색, 정렬</td>
-      <td>이분 탐색, 정렬, 파라매트릭 서치</td>
+      <td>이분 탐색, 정렬, 매개 변수 탐색</td>
       <td align="center"><a href="../Algorithm/2026/09/17/Codeforces_Maximum_Median/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -1099,8 +1099,8 @@
       <td align="center" nowrap="nowrap">2037D</td>
       <td align="center" nowrap="nowrap">Codeforces</td>
       <td><a href="https://codeforces.com/problemset/problem/2037/D">1300</a> Sharky Surfing</td>
-      <td>그리디, 두 포인터, 자료구조</td>
-      <td>그리디, 두 포인터, 자료구조</td>
+      <td>그리디, 두 포인터, 자료 구조</td>
+      <td>그리디, 두 포인터, 자료 구조</td>
       <td align="center"><a href="../Algorithm/2026/09/13/Codeforces_Sharky_Surfing/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -1121,7 +1121,7 @@
       <td><a href="https://codeforces.com/problemset/problem/505/B">1400</a> Mr. Kitayuta's Colorful Graph</td>
       <td>그래프 탐색, BFS</td>
       <td>그래프 탐색, BFS</td>
-      <td align="center"><a href="../Algorithm/2026/09/11/Codeforces_Mr._Kitayuta&#x27;s_Colorful_Graph/">github</a></td>
+      <td align="center"><a href="../Algorithm/2026/09/11/Codeforces_Mr._Kitayuta%27s_Colorful_Graph/">github</a></td>
       <td align="center">-</td>
     </tr>
     <tr>
@@ -1129,8 +1129,8 @@
       <td align="center" nowrap="nowrap">1490E</td>
       <td align="center" nowrap="nowrap">Codeforces</td>
       <td><a href="https://codeforces.com/problemset/problem/1490/E">1400</a> Accidental Victory</td>
-      <td>정렬, 자료구조, 그리디</td>
-      <td>정렬, 자료구조, 그리디</td>
+      <td>정렬, 자료 구조, 그리디</td>
+      <td>정렬, 자료 구조, 그리디</td>
       <td align="center"><a href="../Algorithm/2026/09/10/Codeforces_Accidental_Victory/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -1149,8 +1149,8 @@
       <td align="center" nowrap="nowrap">1526C2</td>
       <td align="center" nowrap="nowrap">Codeforces</td>
       <td><a href="https://codeforces.com/problemset/problem/1526/C2">1600</a> Potions (Hard Version)</td>
-      <td>자료구조, 그리디</td>
-      <td>자료구조 그리디</td>
+      <td>자료 구조, 그리디</td>
+      <td>자료 구조 그리디</td>
       <td align="center"><a href="../Algorithm/2026/09/08/Codeforces_Potions_(Hard_Version)/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -1199,8 +1199,8 @@
       <td align="center" nowrap="nowrap">-</td>
       <td align="center" nowrap="nowrap">프로그래머스</td>
       <td><a href="https://school.programmers.co.kr/learn/courses/30/lessons/131702">Lv3</a> 고고학 최고의 발견</td>
-      <td>백트래킹, 브루트포스, 그리디</td>
-      <td>백트래킹, 브루트포스, 그리디</td>
+      <td>백트래킹, 브루트포싱, 그리디</td>
+      <td>백트래킹, 브루트포싱, 그리디</td>
       <td align="center"><a href="../Algorithm/2026/09/03/프로그래머스_고고학_최고의_발견/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -1219,8 +1219,8 @@
       <td align="center" nowrap="nowrap">1547E</td>
       <td align="center" nowrap="nowrap">Codeforces</td>
       <td><a href="https://codeforces.com/problemset/problem/1547/E">1500</a> Air Conditioners</td>
-      <td>다익스트라, DP</td>
-      <td>다익스트라, DP</td>
+      <td>데이크스트라, DP</td>
+      <td>데이크스트라, DP</td>
       <td align="center"><a href="../Algorithm/2026/09/01/Codeforces_Air_Conditioners/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -1229,8 +1229,8 @@
       <td align="center" nowrap="nowrap">1106D</td>
       <td align="center" nowrap="nowrap">Codeforces</td>
       <td><a href="https://codeforces.com/problemset/problem/1106/D">1500</a> Lunar New Year and a Wander</td>
-      <td>그래프 탐색, 자료구조</td>
-      <td>그래프 탐색, 자료구조</td>
+      <td>그래프 탐색, 자료 구조</td>
+      <td>그래프 탐색, 자료 구조</td>
       <td align="center"><a href="../Algorithm/2026/08/31/Codeforces_Lunar_New_Year_and_a_Wander/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -1240,7 +1240,7 @@
       <td align="center" nowrap="nowrap">Codeforces</td>
       <td><a href="https://codeforces.com/problemset/problem/893/C">1300</a> Rumor</td>
       <td>분리 집합, 그리디</td>
-      <td>Union-Find, 그리디</td>
+      <td>분리 집합, 그리디</td>
       <td align="center"><a href="../Algorithm/2026/08/30/Codeforces_Rumor/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -1249,7 +1249,7 @@
       <td align="center" nowrap="nowrap">1748C</td>
       <td align="center" nowrap="nowrap">Codeforces</td>
       <td><a href="https://codeforces.com/problemset/problem/1748/C">1600</a> Zero-Sum Prefixes</td>
-      <td>누적 합, 자료구조, DP, 그리디</td>
+      <td>누적 합, 자료 구조, DP, 그리디</td>
       <td>누적 합, 빈도 수 카운팅, 그리디</td>
       <td align="center"><a href="../Algorithm/2026/08/29/Codeforces_Zero-Sum_Prefixes/">github</a></td>
       <td align="center">-</td>
@@ -1319,8 +1319,8 @@
       <td align="center" nowrap="nowrap">-</td>
       <td align="center" nowrap="nowrap">프로그래머스</td>
       <td><a href="https://school.programmers.co.kr/learn/courses/30/lessons/81304">Lv4</a> 미로 탈출</td>
-      <td>다익스트라, 그래프 탐색, 비트마스킹</td>
-      <td>다익스트라, 그래프 탐색, 비트마스킹</td>
+      <td>데이크스트라, 그래프 탐색, 비트마스킹</td>
+      <td>데이크스트라, 그래프 탐색, 비트마스킹</td>
       <td align="center"><a href="../Algorithm/2026/08/21/프로그래머스_미로_탈출/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -1369,8 +1369,8 @@
       <td align="center" nowrap="nowrap">787</td>
       <td align="center" nowrap="nowrap">LeetCode</td>
       <td><a href="https://leetcode.com/problems/cheapest-flights-within-k-stops/description/">Medium</a> Cheapest Flights Within K Stops</td>
-      <td>다익스트라</td>
-      <td>다익스트라</td>
+      <td>데이크스트라</td>
+      <td>데이크스트라</td>
       <td align="center"><a href="../Algorithm/2026/08/16/LeetCode_Cheapest_Flights_Within_K_Stops/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -1389,7 +1389,7 @@
       <td align="center" nowrap="nowrap">-</td>
       <td align="center" nowrap="nowrap">코드트리</td>
       <td><a href="https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/pirate-captain-coddy/description">-</a> 해적 선장 코디</td>
-      <td>시뮬레이션, 자료구조, 우선순위 큐</td>
+      <td>시뮬레이션, 자료 구조, 우선순위 큐</td>
       <td>우선순위 큐, 지연 삭제</td>
       <td align="center"><a href="../Algorithm/2026/08/14/코드트리_해적_선장_코디/">github</a></td>
       <td align="center">-</td>
@@ -1419,8 +1419,8 @@
       <td align="center" nowrap="nowrap">-</td>
       <td align="center" nowrap="nowrap">프로그래머스</td>
       <td><a href="https://school.programmers.co.kr/learn/courses/30/lessons/64063/">Lv4</a> 호텔 방 배정</td>
-      <td>희소 배열, Union-Find, 자료구조</td>
-      <td>희소 배열, Union-Find</td>
+      <td>희소 배열, 분리 집합, 자료 구조</td>
+      <td>희소 배열, 분리 집합</td>
       <td align="center"><a href="../Algorithm/2026/08/11/프로그래머스_호텔_방_배정/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -1449,8 +1449,8 @@
       <td align="center" nowrap="nowrap">1353</td>
       <td align="center" nowrap="nowrap">LeetCode</td>
       <td><a href="https://leetcode.com/problems/maximum-number-of-events-that-can-be-attended/description/">Medium</a> Maximum Number of Events That Can Be Attended</td>
-      <td>Union-Find</td>
-      <td>Union-Find, 우선순위 큐, 상태 관리</td>
+      <td>분리 집합</td>
+      <td>분리 집합, 우선순위 큐, 상태 관리</td>
       <td align="center"><a href="../Algorithm/2026/08/08/LeetCode_Maximum_Number_of_Events_That_Can_Be_Attended/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -1459,8 +1459,8 @@
       <td align="center" nowrap="nowrap">1631</td>
       <td align="center" nowrap="nowrap">LeetCode</td>
       <td><a href="https://leetcode.com/problems/path-with-minimum-effort/description/">Medium</a> Path With Minimum Effort</td>
-      <td>다익스트라</td>
-      <td>다익스트라</td>
+      <td>데이크스트라</td>
+      <td>데이크스트라</td>
       <td align="center"><a href="../Algorithm/2026/08/07/LeetCode_Path_With_Minimum_Effort/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -1469,8 +1469,8 @@
       <td align="center" nowrap="nowrap">540</td>
       <td align="center" nowrap="nowrap">LeetCode</td>
       <td><a href="https://leetcode.com/problems/single-element-in-a-sorted-array/description/">Medium</a> Single Element in a Sorted Array</td>
-      <td>이진 탐색</td>
-      <td>이진 탐색</td>
+      <td>이분 탐색</td>
+      <td>이분 탐색</td>
       <td align="center"><a href="../Algorithm/2026/08/06/LeetCode_Single_Element_in_a_Sorted_Array/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -1489,8 +1489,8 @@
       <td align="center" nowrap="nowrap">-</td>
       <td align="center" nowrap="nowrap">프로그래머스</td>
       <td><a href="https://school.programmers.co.kr/learn/courses/30/lessons/1837/">Lv3</a> GPS</td>
-      <td>다익스트라, 0-1 BFS</td>
-      <td>다익스트라, 0-1 BFS</td>
+      <td>데이크스트라, 0-1 BFS</td>
+      <td>데이크스트라, 0-1 BFS</td>
       <td align="center"><a href="../Algorithm/2026/08/04/프로그래머스_GPS/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -1509,8 +1509,8 @@
       <td align="center" nowrap="nowrap">81</td>
       <td align="center" nowrap="nowrap">LeetCode</td>
       <td><a href="https://leetcode.com/problems/search-in-rotated-sorted-array-ii/description/">Medium</a> Search in Rotated Sorted Array II</td>
-      <td>이진 탐색</td>
-      <td>이진 탐색</td>
+      <td>이분 탐색</td>
+      <td>이분 탐색</td>
       <td align="center"><a href="../Algorithm/2026/08/02/LeetCode_Search_in_Rotated_Sorted_Array_II/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -1519,8 +1519,8 @@
       <td align="center" nowrap="nowrap">33</td>
       <td align="center" nowrap="nowrap">LeetCode</td>
       <td><a href="https://leetcode.com/problems/search-in-rotated-sorted-array/description/">Medium</a> Search in Rotated Sorted Array</td>
-      <td>이진 탐색</td>
-      <td>이진 탐색</td>
+      <td>이분 탐색</td>
+      <td>이분 탐색</td>
       <td align="center"><a href="../Algorithm/2026/08/01/LeetCode_Search_in_Rotated_Sorted_Array/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -1530,7 +1530,7 @@
       <td align="center" nowrap="nowrap">LeetCode</td>
       <td><a href="https://leetcode.com/problems/minimum-cost-walk-in-weighted-graph/description/">Hard</a> Minimum Cost Walk in Weighted Graph</td>
       <td>분리 집합</td>
-      <td>Union-Find</td>
+      <td>분리 집합</td>
       <td align="center"><a href="../Algorithm/2026/07/31/LeetCode_Minimum_Cost_Walk_in_Weighted_Graph/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -1579,7 +1579,7 @@
       <td align="center" nowrap="nowrap">1368</td>
       <td align="center" nowrap="nowrap">LeetCode</td>
       <td><a href="https://leetcode.com/problems/minimum-cost-to-make-at-least-one-valid-path-in-a-grid/description/">Hard</a> Minimum Cost to Make at Least One Valid Path in a Grid</td>
-      <td>그래프 탐색, 0-1 BFS, 다익스트라</td>
+      <td>그래프 탐색, 0-1 BFS, 데이크스트라</td>
       <td>0-1 BFS</td>
       <td align="center"><a href="../Algorithm/2026/07/26/LeetCode_Minimum_Cost_to_Make_at_Least_One_Valid_Path_in_a_Grid/">github</a></td>
       <td align="center">-</td>
@@ -1649,8 +1649,8 @@
       <td align="center" nowrap="nowrap">-</td>
       <td align="center" nowrap="nowrap">프로그래머스</td>
       <td><a href="https://school.programmers.co.kr/learn/courses/30/lessons/67260">Lv4</a> 동굴 탐험</td>
-      <td>BFS, 자료구조</td>
-      <td>BFS, 연결리스트, 자료구조, 상태 관리</td>
+      <td>BFS, 자료 구조</td>
+      <td>BFS, 연결 리스트, 자료 구조, 상태 관리</td>
       <td align="center"><a href="../Algorithm/2026/07/19/프로그래머스_동굴_탐험/">github</a></td>
       <td align="center"><a href="https://velog.io/@dong20/Java-프로그래머스-동굴-탐험">velog</a></td>
     </tr>
@@ -1669,7 +1669,7 @@
       <td align="center" nowrap="nowrap">42</td>
       <td align="center" nowrap="nowrap">LeetCode</td>
       <td><a href="https://leetcode.com/problems/trapping-rain-water/description/">hard</a> Trapping Rain Water</td>
-      <td>자료구조, 스택</td>
+      <td>자료 구조, 스택</td>
       <td>스택</td>
       <td align="center"><a href="../Algorithm/2026/07/16/LeetCode_Trapping_Rain_Water/">github</a></td>
       <td align="center">-</td>
@@ -1679,8 +1679,8 @@
       <td align="center" nowrap="nowrap">2246</td>
       <td align="center" nowrap="nowrap">LeetCode</td>
       <td><a href="https://leetcode.com/problems/longest-path-with-different-adjacent-characters/description/">hard</a> Longest Path With Different Adjacent Characters</td>
-      <td>트리에서의 DP, DFS</td>
-      <td>트리에서의 DP, DFS</td>
+      <td>트리 DP, DFS</td>
+      <td>트리 DP, DFS</td>
       <td align="center"><a href="../Algorithm/2026/07/15/LeetCode_Longest_Path_With_Different_Adjacent_Characters/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -1730,7 +1730,7 @@
       <td align="center" nowrap="nowrap">LeetCode</td>
       <td><a href="https://leetcode.com/problems/redundant-connection/description/">Medium</a> Redundant Connection</td>
       <td>그래프 탐색, 트리, 분리 집합</td>
-      <td>DFS, Union-Find</td>
+      <td>DFS, 분리 집합</td>
       <td align="center"><a href="../Algorithm/2026/07/10/LeetCode_Redundant_Connection/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -1760,7 +1760,7 @@
       <td align="center" nowrap="nowrap">LeetCode</td>
       <td><a href="https://leetcode.com/problems/number-of-provinces/description/">Medium</a> Number of Provinces</td>
       <td>그래프 탐색, 분리 집합</td>
-      <td>BFS, DFS, Union-Find</td>
+      <td>BFS, DFS, 분리 집합</td>
       <td align="center"><a href="../Algorithm/2026/07/07/LeetCode_Number_of_Provinces/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -1769,8 +1769,8 @@
       <td align="center" nowrap="nowrap">128</td>
       <td align="center" nowrap="nowrap">LeetCode</td>
       <td><a href="https://leetcode.com/problems/longest-consecutive-sequence/description/">Medium</a> Longest Consecutive Sequence</td>
-      <td>자료구조, Union-Find</td>
-      <td>자료구조</td>
+      <td>자료 구조, 분리 집합</td>
+      <td>자료 구조</td>
       <td align="center"><a href="../Algorithm/2026/07/06/LeetCode_Longest_Consecutive_Sequence/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -1789,7 +1789,7 @@
       <td align="center" nowrap="nowrap">210</td>
       <td align="center" nowrap="nowrap">LeetCode</td>
       <td><a href="https://leetcode.com/problems/course-schedule-ii/description/">Medium</a> Course Schedule II</td>
-      <td>그래프 이론, 위상 정렬</td>
+      <td>그래프, 위상 정렬</td>
       <td>DFS, 위상 정렬</td>
       <td align="center"><a href="../Algorithm/2026/07/04/LeetCode_Course_Schedule_ii/">github</a></td>
       <td align="center">-</td>
@@ -1799,7 +1799,7 @@
       <td align="center" nowrap="nowrap">207</td>
       <td align="center" nowrap="nowrap">LeetCode</td>
       <td><a href="https://leetcode.com/problems/course-schedule/description/">Medium</a> Course Schedule</td>
-      <td>그래프 이론, 위상 정렬</td>
+      <td>그래프, 위상 정렬</td>
       <td>DFS, 위상 정렬</td>
       <td align="center"><a href="../Algorithm/2026/07/03/LeetCode_Course_Schedule/">github</a></td>
       <td align="center">-</td>
@@ -1829,7 +1829,7 @@
       <td align="center" nowrap="nowrap">2920</td>
       <td align="center" nowrap="nowrap">LeetCode</td>
       <td><a href="https://leetcode.com/problems/maximum-points-after-collecting-coins-from-all-nodes/description/">Hard</a> Maximum Points After Collecting Coins From All Nodes</td>
-      <td>트리, DFS, 연결리스트, DP</td>
+      <td>트리, DFS, 연결 리스트, DP</td>
       <td>트리, DFS, DP</td>
       <td align="center"><a href="../Algorithm/2026/06/30/LeetCode_Maximum_Points_After_Collecting_Coins_From_All_Nodes/">github</a></td>
       <td align="center">-</td>
@@ -1900,7 +1900,7 @@
       <td align="center" nowrap="nowrap">SWEA</td>
       <td><a href="https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AWqUzj0arpkDFARG">D4</a> 수지의 수지 맞는 여행</td>
       <td>DFS</td>
-      <td>DFS, 비트 마스킹</td>
+      <td>DFS, 비트마스킹</td>
       <td align="center"><a href="../Algorithm/2026/06/22/SWEA_수지의_수지_맞는_여행/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -1909,8 +1909,8 @@
       <td align="center" nowrap="nowrap">-</td>
       <td align="center" nowrap="nowrap">프로그래머스</td>
       <td><a href="https://school.programmers.co.kr/learn/courses/30/lessons/81303">Lv3</a> 표 편집</td>
-      <td>연결리스트, 스택</td>
-      <td>양방향 연결리스트, 스택</td>
+      <td>연결 리스트, 스택</td>
+      <td>양방향 연결 리스트, 스택</td>
       <td align="center"><a href="../Algorithm/2026/06/21/프로그래머스_표_편집/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -2099,8 +2099,8 @@
       <td align="center" nowrap="nowrap">19118</td>
       <td align="center" nowrap="nowrap">SWEA</td>
       <td><a href="https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AYxCewMqiqwDFASu">D5</a> 언덕길</td>
-      <td>LIS, 이분 탐색, DP</td>
-      <td>LIS, 이분 탐색, DP</td>
+      <td>가장 긴 증가하는 부분 수열 문제, 이분 탐색, DP</td>
+      <td>가장 긴 증가하는 부분 수열 문제, 이분 탐색, DP</td>
       <td align="center"><a href="../Algorithm/2026/06/01/SWEA_언덕길/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -2109,7 +2109,7 @@
       <td align="center" nowrap="nowrap">9325</td>
       <td align="center" nowrap="nowrap">SWEA</td>
       <td><a href="https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AW-hfS2qgA0DFAVg">D6</a> 백화점</td>
-      <td>자료구조, 덱, 두 포인터, 누적 합</td>
+      <td>자료 구조, 덱, 두 포인터, 누적 합</td>
       <td>덱, LazyDelete, 두 포인터, 누적 합</td>
       <td align="center"><a href="../Algorithm/2026/05/31/SWEA_백화점/">github</a></td>
       <td align="center"><a href="https://velog.io/@dong20/Java-SWEA-백화점">velog</a></td>
@@ -2119,8 +2119,8 @@
       <td align="center" nowrap="nowrap">25838</td>
       <td align="center" nowrap="nowrap">SWEA</td>
       <td><a href="https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AZtxnSyquD7HBIQE">D4</a> 여우 줄이기</td>
-      <td>자료구조, Stack</td>
-      <td>Stack</td>
+      <td>자료 구조, 스택</td>
+      <td>스택</td>
       <td align="center"><a href="../Algorithm/2026/05/30/SWEA_여우_줄이기/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -2139,8 +2139,8 @@
       <td align="center" nowrap="nowrap">1259</td>
       <td align="center" nowrap="nowrap">SWEA</td>
       <td><a href="https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AV18NaZqIt8CFAZN">D5</a> 금속막대</td>
-      <td>자료구조</td>
-      <td>자료구조, 연결 리스트</td>
+      <td>자료 구조</td>
+      <td>자료 구조, 연결 리스트</td>
       <td align="center"><a href="../Algorithm/2026/05/28/SWEA_금속막대/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -2149,8 +2149,8 @@
       <td align="center" nowrap="nowrap">4534</td>
       <td align="center" nowrap="nowrap">SWEA</td>
       <td><a href="https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AWO6esOKOKQDFAWw">D5</a> 트리 흑백 색칠</td>
-      <td>Tree, 트리에서의 DP</td>
-      <td>트리에서의 DP</td>
+      <td>트리, 트리 DP</td>
+      <td>트리 DP</td>
       <td align="center"><a href="../Algorithm/2026/05/27/트리_흑백_색칠/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -2159,7 +2159,7 @@
       <td align="center" nowrap="nowrap">-</td>
       <td align="center" nowrap="nowrap">프로그래머스</td>
       <td><a href="https://school.programmers.co.kr/learn/courses/30/lessons/1832">Lv3</a> 보행자 천국</td>
-      <td>DP(동적 계획법)</td>
+      <td>DP</td>
       <td>DP, 수학</td>
       <td align="center"><a href="../Algorithm/2026/05/26/프로그래머스_보행자_천국/">github</a></td>
       <td align="center">-</td>
@@ -2189,8 +2189,8 @@
       <td align="center" nowrap="nowrap">7534</td>
       <td align="center" nowrap="nowrap">SWEA</td>
       <td><a href="https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AWopE0K61xADFARx">D5</a> 스택 장인</td>
-      <td>Stack</td>
-      <td>Stack</td>
+      <td>스택</td>
+      <td>스택</td>
       <td align="center"><a href="../Algorithm/2026/05/23/SWEA_스택_장인/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -2199,7 +2199,7 @@
       <td align="center" nowrap="nowrap">7991</td>
       <td align="center" nowrap="nowrap">SWEA</td>
       <td><a href="https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AWvQdg1KU3QDFASy">D5</a> 줄 세우기</td>
-      <td>그리디, 비둘기 집의 원리</td>
+      <td>그리디, 비둘기집 원리</td>
       <td>그리디, 정렬</td>
       <td align="center"><a href="../Algorithm/2026/05/22/SWEA_줄_세우기/">github</a></td>
       <td align="center">-</td>
@@ -2219,7 +2219,7 @@
       <td align="center" nowrap="nowrap">10037</td>
       <td align="center" nowrap="nowrap">SWEA</td>
       <td><a href="https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AXJZ-XXKCb0DFAU3">D6</a> 트리 복구</td>
-      <td>Tree, 위상 정렬</td>
+      <td>트리, 위상 정렬</td>
       <td>위상 정렬</td>
       <td align="center"><a href="../Algorithm/2026/05/20/SWEA_트리_복구/">github</a></td>
       <td align="center">-</td>
@@ -2229,8 +2229,8 @@
       <td align="center" nowrap="nowrap">-</td>
       <td align="center" nowrap="nowrap">프로그래머스</td>
       <td><a href="https://school.programmers.co.kr/learn/courses/30/lessons/133500">Lv3</a> 등대</td>
-      <td>Tree, 트리에서의 DP, BFS, DFS</td>
-      <td>Tree, DP</td>
+      <td>트리, 트리 DP, BFS, DFS</td>
+      <td>트리, DP</td>
       <td align="center"><a href="../Algorithm/2026/05/19/프로그래머스_등대/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -2239,8 +2239,8 @@
       <td align="center" nowrap="nowrap">-</td>
       <td align="center" nowrap="nowrap">프로그래머스</td>
       <td><a href="https://school.programmers.co.kr/learn/courses/30/lessons/118668">Lv3</a> 코딩 테스트 공부</td>
-      <td>DP(동적계획법), 다익스트라</td>
-      <td>DP(동적계획법), 다익스트라</td>
+      <td>DP(동적계획법), 데이크스트라</td>
+      <td>DP(동적계획법), 데이크스트라</td>
       <td align="center"><a href="../Algorithm/2026/05/18/프로그래머스_코딩_테스트_공부/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -2259,8 +2259,8 @@
       <td align="center" nowrap="nowrap">-</td>
       <td align="center" nowrap="nowrap">프로그래머스</td>
       <td><a href="https://school.programmers.co.kr/learn/courses/30/lessons/118670">Lv4</a> 행렬과 연산</td>
-      <td>자료구조, Deque</td>
-      <td>Deque</td>
+      <td>자료 구조, 덱</td>
+      <td>덱</td>
       <td align="center"><a href="../Algorithm/2026/05/15/프로그래머스_행렬과_연산/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -2269,7 +2269,7 @@
       <td align="center" nowrap="nowrap">-</td>
       <td align="center" nowrap="nowrap">프로그래머스</td>
       <td><a href="https://school.programmers.co.kr/learn/courses/30/lessons/12904">Lv3</a> 가장 긴 팰린드롬</td>
-      <td>DP(동적 계획법)</td>
+      <td>DP</td>
       <td>DP, 팰린드롬</td>
       <td align="center"><a href="../Algorithm/2026/05/14/프로그래머스_가장_긴_팰린드롬/">github</a></td>
       <td align="center">-</td>
@@ -2279,8 +2279,8 @@
       <td align="center" nowrap="nowrap">1795</td>
       <td align="center" nowrap="nowrap">SWEA</td>
       <td><a href="https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AV4xuqCqBeUDFAUx">D6</a> 인수의 생일 파티</td>
-      <td>Dijkstra, SPFA</td>
-      <td>Dijkstra, SPFA, 모듈화</td>
+      <td>데이크스트라, SPFA</td>
+      <td>데이크스트라, SPFA, 모듈화</td>
       <td align="center"><a href="../Algorithm/2026/05/13/SWEA_인수의_생일_파티/">github</a></td>
       <td align="center"><a href="https://velog.io/@dong20/Java-SWEA-인수의-생일-파티">velog</a></td>
     </tr>
@@ -2289,8 +2289,8 @@
       <td align="center" nowrap="nowrap">-</td>
       <td align="center" nowrap="nowrap">프로그래머스</td>
       <td><a href="https://school.programmers.co.kr/learn/courses/30/lessons/68646">Lv3</a> 풍선 터트리기</td>
-      <td>Stack</td>
-      <td>Stack, Sorting, PriorityQueue</td>
+      <td>스택</td>
+      <td>스택, Sorting, PriorityQueue</td>
       <td align="center"><a href="../Algorithm/2026/05/12/프로그래머스_풍선_터트리기/">github</a></td>
       <td align="center"><a href="https://velog.io/@dong20/Java-프로그래머스-풍선-터트리기">velog</a></td>
     </tr>
@@ -2319,7 +2319,7 @@
       <td align="center" nowrap="nowrap">3289</td>
       <td align="center" nowrap="nowrap">SWEA</td>
       <td><a href="https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AWBJKA6qr2oDFAWr">D4</a> 서로소 집합</td>
-      <td>분리 집합, Union-Find</td>
+      <td>분리 집합</td>
       <td>경로 압축</td>
       <td align="center"><a href="../Algorithm/2026/05/09/SWEA_서로소_집합/">github</a></td>
       <td align="center">-</td>
@@ -2359,7 +2359,7 @@
       <td align="center" nowrap="nowrap">1849</td>
       <td align="center" nowrap="nowrap">SWEA</td>
       <td><a href="https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AV5LeQJqDpwDFAXc">D6</a> 영준이의 무게 측정</td>
-      <td>Union-Find, 가중치 분리 집합 (Weighted DSU)</td>
+      <td>분리 집합, 가중치 분리 집합</td>
       <td>가중치 갱신 타이밍, 경로 압축, 수학적 역산</td>
       <td align="center"><a href="../Algorithm/2026/05/05/SWEA_영준이의_무게측정/">github</a></td>
       <td align="center"><a href="https://velog.io/@dong20/c-SWEA-영준이의-무게측정">velog</a></td>
@@ -2379,8 +2379,8 @@
       <td align="center" nowrap="nowrap">21</td>
       <td align="center" nowrap="nowrap">LeetCode</td>
       <td><a href="https://leetcode.com/problems/merge-two-sorted-lists/description/">Easy</a> Merge Two Sorted Lists</td>
-      <td>병합 정렬, 연결리스트, 두 포인터</td>
-      <td>연결리스트, 두 포인터, 더미 노드, 잔여 리스트 연결</td>
+      <td>병합 정렬, 연결 리스트, 두 포인터</td>
+      <td>연결 리스트, 두 포인터, 더미 노드, 잔여 리스트 연결</td>
       <td align="center"><a href="../Algorithm/2026/05/02/LeetCode_MergeTwoSortedLists/">github</a></td>
       <td align="center">-</td>
     </tr>
@@ -2389,8 +2389,8 @@
       <td align="center" nowrap="nowrap">-</td>
       <td align="center" nowrap="nowrap">프로그래머스</td>
       <td><a href="https://school.programmers.co.kr/learn/courses/30/lessons/67259">Lv3</a> 경주로 건설</td>
-      <td>다익스트라, 0-1 BFS 응용</td>
-      <td>우선순위 큐, Deque, 거리 갱신, 방향별 상태 관리, 성능 최적화</td>
+      <td>데이크스트라, 0-1 BFS 응용</td>
+      <td>우선순위 큐, 덱, 거리 갱신, 방향별 상태 관리, 성능 최적화</td>
       <td align="center"><a href="../Algorithm/2026/05/01/프로그래머스_경주로건설/">github</a></td>
       <td align="center"><a href="https://velog.io/@dong20/Java-프로그래머스-경주로-건설">velog</a></td>
     </tr>
@@ -2400,7 +2400,7 @@
       <td align="center" nowrap="nowrap">SWEA</td>
       <td><a href="https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AYtrEOraDk0DFAR-">D4</a> 점프 놀이</td>
       <td>DP, DFS</td>
-      <td>메모이제이션, TopDown, BottomUp, 정적 연결리스트, 성능 최적화</td>
+      <td>메모이제이션, TopDown, BottomUp, 정적 연결 리스트, 성능 최적화</td>
       <td align="center"><a href="../Algorithm/2026/04/30/SWEA_19004/">github</a></td>
       <td align="center"><a href="https://velog.io/@dong20/SWEA-19004-점프-놀이D4">velog</a></td>
     </tr>
