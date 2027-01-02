@@ -1,5 +1,18 @@
 # 📅 Algorithm Solve Log
 
+### 🚀 2027-01-02 | Platinum Ⅲ [열혈강호 4](https://www.acmicpc.net/problem/11378)
+
+> 플랫폼: BaekJoon <br>
+> 알고리즘: 이분 매칭, 그래프
+
+**💡 풀이 핵심(Core Logic):**
+
+* **다중 매칭:** 최대 K번 추가 매칭이 가능하다는 것이 핵심
+
+**🔗 기록:** [github](../Algorithm/2027/01/02/BaekJoon_열혈강호_4/)
+
+---
+
 ### 🚀 2027-01-01 | Platinum Ⅲ [상어의 저녁식사](https://www.acmicpc.net/problem/1671)
 
 > 플랫폼: BaekJoon <br>
